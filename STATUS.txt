@@ -1,32 +1,15 @@
-STATUS PUSAT LOG | 2026-12-20 20:28:24
-repo pusat: https://github.com/enrikobastian/log-sd
-satu baris per akun; sumber = repo log masing-masing akun
+STATUS LAPORAN | 2026-12-20 21:01:35
+11 akun | 11,000 wallet | terscan 2 | saldo 5016.4037 FLOP
 
-=== FAUCET ===
-akun        wallet     OK  gagal        FLOP  hari ini        update
-faucet1       1000    247   1583     1270.00  siap belanja  21 mnt lalu
-faucet2       1000    220   1313     1100.00          0 OK  15 mnt lalu
-faucet3       1000     90     44      450.00          0 OK  15 mnt lalu
-faucet4       1000    101     58      505.00          0 OK  15 mnt lalu
-faucet5       1000     69     43      345.00          0 OK  15 mnt lalu
-faucet6       1000    351    173     1755.00        143 OK  15 mnt lalu
-faucet7       1000     18     11       90.00          0 OK  15 mnt lalu
-faucet8       1000      0      0        0.00          0 OK  15 mnt lalu
-faucet9       1000      0      0        0.00          0 OK  15 mnt lalu
-faucet10      1000      0      0        0.00          0 OK  15 mnt lalu
-faucet11      1000    280    109     1400.00         24 OK  15 mnt lalu
-
-=== BELANJA ===
-akun        wallet     OK  gagal        FLOP  hari ini        update
-belanja1      1000      1      1        0.51      1 sukses  2 jam lalu
-belanja2      1000      0      0        0.00             -  2 jam lalu
-belanja3      1000      0      0        0.00             -  2 jam lalu
-belanja4      1000      0      0        0.00             -  2 jam lalu
-belanja5      1000      0      0        0.00             -  2 jam lalu
-belanja6      1000      0      0        0.00             -  2 jam lalu
-belanja7      1000      0      0        0.00             -  2 jam lalu
-belanja8      1000      0      0        0.00             -  2 jam lalu
-belanja9      1000      0      0        0.00             -  2 jam lalu
-belanja10     1000      0      0        0.00             -  2 jam lalu
-belanja11     1000      0      0        0.00             -  2 jam lalu
-
+akun        wallet  terscan       saldo    ok  gagal  spend      flop
+faucet1       1000        2     31.4037    72   1578     43    286.54
+faucet2       1000        0     15.0000    45   1308      0      0.00
+faucet3       1000        0   4925.0000    90     44      0      0.00
+faucet4       1000        0      0.0000   101     58      0      0.00
+faucet5       1000        0     15.0000    69     43      0      0.00
+faucet6       1000        0      0.0000   176    168      0      0.00
+faucet7       1000        0      0.0000    18     11      0      0.00
+faucet8       1000        0      0.0000     0      0      0      0.00
+faucet9       1000        0      0.0000     0      0      0      0.00
+faucet10      1000        0      0.0000     0      0      0      0.00
+faucet11      1000        0     30.0000   105    104      0      0.00

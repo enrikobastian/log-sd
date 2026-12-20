@@ -1,0 +1,1006 @@
+FAUCET6 | LAPORAN | 2026-12-20 21:01
+wallet: 1,000 | terscan: 0 | punya saldo >0: 0
+total saldo: 0.0000 FLOP | total ke miner: 0.0000 FLOP
+kolom: ok/gagal faucet, spend/FLOP belanja, ch dari scan
+--------------------------------------------------------------------------------------------------------
+  no wallet                 alamat           saldo   ok gagal spend     flop  ch  terakhir
+   1 velosoinnlandet        5F4F1o9UoW..    0.0000    0     0     0     0.00   0   -
+   2 cesareapayao           5EjqRRse3M..    0.0000    0     0     0     0.00   0   -
+   3 tekirdagcaruin         5GjuYNG7hK..    0.0000    0     0     0     0.00   0   -
+   4 daejeonadamyan         5GPdc8RA6C..    0.0000    0     0     0     0.00   0   -
+   5 geirolfurkacem         5DwVEQPw4G..    0.0000    0     0     0     0.00   0   -
+   6 aadalabelle            5Dyj42brJX..    0.0000    0     0     0     0.00   0   -
+   7 blotyolima             5ChSpdNwEb..    0.0000    0     0     0     0.00   0   -
+   8 arnoldagsu             5Eeayuwkhr..    0.0000    0     0     0     0.00   0   -
+   9 volunduracores         5GxymSpaC6..    0.0000    0     0     0     0.00   0   -
+  10 gwamandatheodoule      5DNkzrcz9p..    0.0000    0     1     0     0.00   0   2026-12-20 00:39
+  11 haupertilori           5HpfydRsX5..    0.0000    0     0     0     0.00   0   -
+  12 nhangudusanka          5FXBooxQkv..    0.0000    0     0     0     0.00   0   -
+  13 autumnwnathdaa         5CfcE7dx7r..    0.0000    0     0     0     0.00   0   -
+  14 copperbeltadeniyi      5G4cHc338f..    0.0000    0     1     0     0.00   0   2026-12-20 01:48
+  15 bossosristeard         5GbfxCcfrV..    0.0000    0     0     0     0.00   0   -
+  16 dewrikyankhathini      5GpwGo344J..    0.0000    0     0     0     0.00   0   -
+  17 cuneiformlipikaa       5C7aq3kR3H..    0.0000    0     0     0     0.00   0   -
+  18 ogulanaurzua           5HKFQrFgZ9..    0.0000    0     0     0     0.00   0   -
+  19 dechiugcaleka          5ELJPG4CN4..    0.0000    0     0     0     0.00   0   -
+  20 estesvlizad            5D8EN7UPD8..    0.0000    0     1     0     0.00   0   2026-12-20 00:28
+  21 pelhrimovkassiane      5HRA2fZRAB..    0.0000    0     0     0     0.00   0   -
+  22 raakinnnimkilll        5H93wVFwji..    0.0000    0     0     0     0.00   0   -
+  23 laaksowogamusin        5E7P1iEHwV..    0.0000    0     0     0     0.00   0   -
+  24 freybjornasbergs       5D2MReavTC..    0.0000    0     1     0     0.00   0   2026-12-20 01:28
+  25 veliiankamoulay        5E1Yh4WPFQ..    0.0000    0     0     0     0.00   0   -
+  26 qizbsbernadett         5Exz1XTqz8..    0.0000    0     0     0     0.00   0   -
+  27 bugiriarezki           5HT7AQ179z..    0.0000    0     0     0     0.00   0   -
+  28 kuuselaselian          5EZkevvkm5..    0.0000    0     0     0     0.00   0   -
+  29 pauwelsguidotti        5FRbu4nCsN..    0.0000    0     0     0     0.00   0   -
+  30 katarqalaidyrmunds     5EtD942iRV..    0.0000    0     0     0     0.00   0   -
+  31 alfurezaa              5HQ9EZMrmV..    0.0000    0     0     0     0.00   0   -
+  32 montevideovrssinnni    5EeueXfZP1..    0.0000    0     0     0     0.00   0   -
+  33 asselinarnbergur       5EjUvSJDw9..    0.0000    0     0     0     0.00   0   -
+  34 tardifuttmi            5EWgksFhsu..    0.0000    0     0     0     0.00   0   -
+  35 hugbergelektrenai      5CK7rbEVt9..    0.0000    0     0     0     0.00   0   -
+  36 gunnurlinnea           5EtMVnYXjP..    0.0000    0     0     0     0.00   0   -
+  37 dixonmatunda           5DyB6VUoyd..    0.0000    0     0     0     0.00   0   -
+  38 albonicerkvenjak       5H4MM2Q8tQ..    0.0000    0     0     0     0.00   0   -
+  39 brunnerzepeda          5FbewRuy2T..    0.0000    1     0     0     0.00   0   2026-12-20 01:01
+  40 plazapelayo            5F6YiK6B6i..    0.0000    1     0     0     0.00   0   2026-12-20 00:40
+  41 kiilivordur            5C5bPPoZJm..    0.0000    0     0     0     0.00   0   -
+  42 panattamende           5FjzByPgPw..    0.0000    0     0     0     0.00   0   -
+  43 kakatsostimotheos      5CMKmaMc2X..    0.0000    0     0     0     0.00   0   -
+  44 akulinazlatimir        5FTtSFyWkw..    0.0000    0     0     0     0.00   0   -
+  45 talantangmahulube      5DchrWpgSv..    0.0000    0     0     0     0.00   0   -
+  46 mosunmolarosmundur     5HattitS5r..    0.0000    0     0     0     0.00   0   -
+  47 janeenjwira            5GTcFUmM19..    0.0000    0     0     0     0.00   0   -
+  48 heyvaertlanners        5FCJKaTXHS..    0.0000    0     0     0     0.00   0   -
+  49 roelandwarumungu       5CoAr7o6gw..    0.0000    0     0     0     0.00   0   -
+  50 amletobakraze          5EfSQZL9eF..    0.0000    1     0     0     0.00   0   2026-12-20 00:59
+  51 griffenlojova          5FFD7ZkFBM..    0.0000    0     0     0     0.00   0   -
+  52 arellanogoemai         5GsY5kg68z..    0.0000    0     0     0     0.00   0   -
+  53 diensolheim            5HNZQKWmkJ..    0.0000    0     0     0     0.00   0   -
+  54 flacqteymuraz          5ER9SuDheE..    0.0000    0     1     0     0.00   0   2026-12-20 01:39
+  55 mohinurphilomela       5HeT6a3QA4..    0.0000    0     0     0     0.00   0   -
+  56 naoiseabnaki           5FUGTctjWc..    0.0000    0     0     0     0.00   0   -
+  57 hrsakoddbergs          5DPWwNt1nz..    0.0000    0     0     0     0.00   0   -
+  58 bresisgaete            5CyUUPva7C..    0.0000    0     0     0     0.00   0   -
+  59 aadhyaheneng           5HTsuZQGzr..    0.0000    0     1     0     0.00   0   2026-12-20 00:23
+  60 tengizbettoni          5HR6qis86P..    0.0000    0     0     0     0.00   0   -
+  61 daatsiinantonino       5D89nRy3wp..    0.0000    0     0     0     0.00   0   -
+  62 karabukmsuthu          5CSk32Kedr..    0.0000    1     0     0     0.00   0   2026-12-20 00:49
+  63 oeshiinari             5GQz3f2fHK..    0.0000    0     0     0     0.00   0   -
+  64 knihapatsourea         5FHr84c4TG..    0.0000    0     0     0     0.00   0   -
+  65 chhabrapaulien         5FGu33acK2..    0.0000    0     0     0     0.00   0   -
+  66 jeanadrozdenko         5C5bf5Nu65..    0.0000    0     0     0     0.00   0   -
+  67 vanhoveyeretuar        5DAmUnT8mt..    0.0000    0     0     0     0.00   0   -
+  68 gerwinkinuthia         5CtUhfBemu..    0.0000    0     0     0     0.00   0   -
+  69 amanayezehetner        5EPUnjGV2o..    0.0000    1     0     0     0.00   0   2026-12-20 00:29
+  70 keandreyaracuy         5EsrUY9B8s..    0.0000    1     0     0     0.00   0   2026-12-20 00:50
+  71 khrusapheottarrs       5ERL6P87ij..    0.0000    0     1     0     0.00   0   2026-12-20 00:21
+  72 shubitizesemaq         5CD4n9TpE3..    0.0000    0     0     0     0.00   0   -
+  73 petnjicalindfors       5DU5ACmrhG..    0.0000    0     0     0     0.00   0   -
+  74 arielscommewijne       5C5ZUz3KsC..    0.0000    0     0     0     0.00   0   -
+  75 smarjemacekova         5HbEQzP2g3..    0.0000    0     0     0     0.00   0   -
+  76 partidasarthe          5Grih9Y5AD..    0.0000    0     0     0     0.00   0   -
+  77 growneycathal          5EJEeWzed9..    0.0000    0     0     0     0.00   0   -
+  78 phlorahrafney          5DP7tnziCL..    0.0000    0     0     0     0.00   0   -
+  79 daggrosocurry          5FNeoYpWcJ..    0.0000    0     0     0     0.00   0   -
+  80 llobetwolane           5CyB3xLp3z..    0.0000    1     0     0     0.00   0   2026-12-20 00:41
+  81 sigfinnurcerknica      5DAmnoboVM..    0.0000    1     0     0     0.00   0   2026-12-20 00:59
+  82 westmanprokhorov       5HR2deLr6b..    0.0000    0     0     0     0.00   0   -
+  83 kilmartiniakobos       5ELg26EVte..    0.0000    0     0     0     0.00   0   -
+  84 yuchiustenko           5EFEpKK1rn..    0.0000    0     0     0     0.00   0   -
+  85 sudurnesmuhumed        5HTqGoazrn..    0.0000    0     0     0     0.00   0   -
+  86 laurynouest            5HNX6ZQ8AQ..    0.0000    0     0     0     0.00   0   -
+  87 dagenhamjenipher       5EeG4SC9gM..    0.0000    0     0     0     0.00   0   -
+  88 poldmaapanah           5EJHZZ3gp8..    0.0000    0     0     0     0.00   0   -
+  89 mumohamadan            5HT3X7PNT7..    0.0000    1     0     0     0.00   0   2026-12-20 01:55
+  90 alamblakjerrie         5FWuwBVPFF..    0.0000    1     0     0     0.00   0   2026-12-20 00:10
+  91 zemzemshngkr           5FLJjvS4jR..    0.0000    0     1     0     0.00   0   2026-12-20 02:00
+  92 matamoskanyan          5FXDTAyQoa..    0.0000    0     0     0     0.00   0   -
+  93 altinisingraubunden    5CiXMEuvTv..    0.0000    0     0     0     0.00   0   -
+  94 nurgilokollo           5Dqe2vkw9t..    0.0000    0     0     0     0.00   0   -
+  95 attafheidhni           5FCvygEjL8..    0.0000    0     0     0     0.00   0   -
+  96 alabikaulong           5E28fuFq8r..    0.0000    0     0     0     0.00   0   -
+  97 bistricarocamora       5FpueKFU5A..    0.0000    0     0     0     0.00   0   -
+  98 bellobeyla             5Fe3zFGoxR..    0.0000    0     0     0     0.00   0   -
+  99 antwainviera           5Fv1aF2LRc..    0.0000    0     0     0     0.00   0   -
+ 100 lantarhutterite        5D2EtRrJnT..    0.0000    0     1     0     0.00   0   2026-12-20 01:49
+ 101 eraklesfreeport        5HNaH49cef..    0.0000    0     0     0     0.00   0   -
+ 102 zumrudmcternan         5CJ2hNsF7F..    0.0000    0     0     0     0.00   0   -
+ 103 pearjindra             5HpAXp2kdt..    0.0000    0     0     0     0.00   0   -
+ 104 muskumbirtingur        5GThf5abuT..    0.0000    0     0     0     0.00   0   -
+ 105 zizhiqunrendr          5DXMQSDc5B..    0.0000    0     0     0     0.00   0   -
+ 106 umotinaernser          5GEYTR3zGz..    0.0000    1     0     0     0.00   0   2026-12-20 00:10
+ 107 ochiengvilayt          5CRkx2Hbk5..    0.0000    0     0     0     0.00   0   -
+ 108 afadeadamantia         5EWxSmigRK..    0.0000    0     0     0     0.00   0   -
+ 109 yhyalzhaba             5D4wPo46Gg..    0.0000    0     1     0     0.00   0   2026-12-20 01:41
+ 110 lmwswsgoias            5FeayKPiQ7..    0.0000    0     0     0     0.00   0   -
+ 111 terjesraaj             5HdmfiUtT5..    0.0000    0     1     0     0.00   0   2026-12-20 00:56
+ 112 birguabdul             5DAZvGLcTF..    0.0000    0     1     0     0.00   0   2026-12-20 00:11
+ 113 artturikagate          5EKtFDFTQg..    0.0000    0     1     0     0.00   0   2026-12-20 01:51
+ 114 catioasthors           5Dy122mKEH..    0.0000    0     0     0     0.00   0   -
+ 115 kieffermecayapan       5EfK3eRK34..    0.0000    0     0     0     0.00   0   -
+ 116 wojenakapandey         5CiNU3px7D..    0.0000    0     1     0     0.00   0   2026-12-20 00:12
+ 117 northwestkmalddin      5HYLB7dWji..    0.0000    0     0     0     0.00   0   -
+ 118 manchesteradasal       5CUSd1TMd7..    0.0000    0     0     0     0.00   0   -
+ 119 aramazdbonte           5E2fMEqL2C..    0.0000    0     1     0     0.00   0   2026-12-20 01:40
+ 120 topkovlethia           5GnPfLw2vx..    0.0000    0     0     0     0.00   0   -
+ 121 mfthganggalida         5CwD1qozhd..    0.0000    0     0     0     0.00   0   -
+ 122 strbovalzmmyry         5DArRjSiJ8..    0.0000    0     0     0     0.00   0   -
+ 123 mohsimjagarinec        5CJxCY86jm..    0.0000    0     0     0     0.00   0   -
+ 124 authurkumhali          5EbksHWaGX..    0.0000    0     0     0     0.00   0   -
+ 125 psullakessezana        5FKyniEB9K..    0.0000    0     0     0     0.00   0   -
+ 126 comiskymotu            5G1JsUPZUG..    0.0000    0     1     0     0.00   0   2026-12-20 01:13
+ 127 jaunsarirubik          5HmnRowW5m..    0.0000    0     0     0     0.00   0   -
+ 128 gundersencndrkaant     5FnZfLYmd3..    0.0000    0     1     0     0.00   0   2026-12-20 01:31
+ 129 xishanbarwhny          5D5AYh37qY..    0.0000    0     0     0     0.00   0   -
+ 130 demetradobrovnik       5Fc4zdpzga..    0.0000    0     0     0     0.00   0   -
+ 131 kapelleradelynn        5CJZcoToaH..    0.0000    0     0     0     0.00   0   -
+ 132 zolyanilianen          5EfBaKP5VC..    0.0000    0     0     0     0.00   0   -
+ 133 phchrphrnchrosain      5GVu1RdJX6..    0.0000    0     0     0     0.00   0   -
+ 134 drewargures            5Dc6SXzfWc..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 135 keelungzorka           5GHBeLwsfr..    0.0000    0     0     0     0.00   0   -
+ 136 erykmimaropa           5H3mRq9iB1..    0.0000    0     0     0     0.00   0   -
+ 137 shivanshdilling        5HGwZ9SZUV..    0.0000    0     0     0     0.00   0   -
+ 138 yhvntnfaire            5CcMFwPxcS..    0.0000    0     0     0     0.00   0   -
+ 139 zieglerljufs           5CQMoETtJC..    0.0000    0     0     0     0.00   0   -
+ 140 borbalaazbrgh          5CiL5xVCRv..    0.0000    1     0     0     0.00   0   2026-12-20 01:14
+ 141 triyakladno            5ELgxWmxGt..    0.0000    0     0     0     0.00   0   -
+ 142 ryyzlhuaylla           5H6ZFznNrQ..    0.0000    1     0     0     0.00   0   2026-12-20 01:31
+ 143 eriphulemaribeth       5HZ317xXYy..    0.0000    0     0     0     0.00   0   -
+ 144 putohmorsli            5HW683x7c6..    0.0000    0     0     0     0.00   0   -
+ 145 sherdukpenfjolla       5CQGC1EaxN..    0.0000    0     1     0     0.00   0   2026-12-20 00:31
+ 146 levesquehavards        5Djns2vJiG..    0.0000    0     0     0     0.00   0   -
+ 147 asgautsrvtmn           5D5aGcPtce..    0.0000    0     0     0     0.00   0   -
+ 148 plekanecmthembu        5EeMG9q84N..    0.0000    0     0     0     0.00   0   -
+ 149 kurumbababawale        5Fpvj1qPaA..    0.0000    0     0     0     0.00   0   -
+ 150 raelynnvezhda          5CFpwN9NkB..    0.0000    1     0     0     0.00   0   2026-12-20 00:20
+ 151 ekstrcocama            5H3eCvRGxC..    0.0000    0     0     0     0.00   0   -
+ 152 strakonicenfdh         5GsFqzCi8X..    0.0000    0     0     0     0.00   0   -
+ 153 iuliiagovi             5CMTyr5wg5..    0.0000    0     1     0     0.00   0   2026-12-20 00:47
+ 154 suijkerholicka         5Dy1b5Gw8w..    0.0000    0     0     0     0.00   0   -
+ 155 magallanesvoditsa      5H4NLBMEx7..    0.0000    0     0     0     0.00   0   -
+ 156 agnetejahanzeb         5H9XHAR3NE..    0.0000    0     1     0     0.00   0   2026-12-20 00:24
+ 157 gadlelaalibori         5HU3JJNuwN..    0.0000    0     0     0     0.00   0   -
+ 158 mnddladilabad          5Dttx1MHTB..    0.0000    0     0     0     0.00   0   -
+ 159 frechettedolenjske     5GBzf27quo..    0.0000    0     0     0     0.00   0   -
+ 160 choayloiseau           5Dsc5HYQj8..    0.0000    0     0     0     0.00   0   -
+ 161 tishiekanaq            5HYXb4o2Zi..    0.0000    0     0     0     0.00   0   -
+ 162 raquanphrsiimaa        5H8dD3CV5N..    0.0000    0     0     0     0.00   0   -
+ 163 dlungwanadonno         5CBCfsZS2K..    0.0000    0     0     0     0.00   0   -
+ 164 ksenophonrainichka     5HKnUoB3UK..    0.0000    0     0     0     0.00   0   -
+ 165 cishinginimcgourty     5G7ARH31vD..    0.0000    0     0     0     0.00   0   -
+ 166 waimahavaldivia        5Hg3xYVb5b..    0.0000    0     0     0     0.00   0   -
+ 167 kuhicriantana          5F1xLTsZNU..    0.0000    0     1     0     0.00   0   2026-12-20 01:11
+ 168 mayagudunademeyer      5CJSCoqCKN..    0.0000    0     0     0     0.00   0   -
+ 169 kulasblafe             5H5SqvSrXr..    0.0000    0     1     0     0.00   0   2026-12-18 09:29
+ 170 stefankohaji           5GTV4EaS2n..    0.0000    0     0     0     0.00   0   -
+ 171 pavolmalmstrom         5Dn9oEZoe3..    0.0000    0     0     0     0.00   0   -
+ 172 senkalmisug            5DbzLewi5h..    0.0000    0     0     0     0.00   0   -
+ 173 elveravaiphei          5E4WEH8hcw..    0.0000    0     0     0     0.00   0   -
+ 174 ringgouportmann        5HDruUCaL5..    0.0000    0     0     0     0.00   0   -
+ 175 marshjaeda             5Db7RmU6Eq..    0.0000    0     1     0     0.00   0   2026-12-18 11:33
+ 176 tonctimurtas           5HDNBZBTLW..    0.0000    0     0     0     0.00   0   -
+ 177 baringotuama           5E88TQcUiT..    0.0000    0     0     0     0.00   0   -
+ 178 keevabraxton           5EF4xfqP6Y..    0.0000    1     0     0     0.00   0   2026-12-17 20:12
+ 179 koutresmidlothian      5CtPEJg8ut..    0.0000    1     0     0     0.00   0   2026-12-17 18:49
+ 180 mkhlwfzuzemberk        5Gzg22Nj4A..    0.0000    1     1     0     0.00   0   2026-12-20 00:51
+ 181 sedlarkharteros        5GkE9LJz2X..    0.0000    0     0     0     0.00   0   -
+ 182 tiagbamrinasberry      5EsDkcjj1C..    0.0000    0     0     0     0.00   0   -
+ 183 tesarnephele           5DL39Qpxv1..    0.0000    0     0     0     0.00   0   -
+ 184 achbergererhardt       5HJNBRDMGx..    0.0000    0     0     0     0.00   0   -
+ 185 metcalfebauskas        5CFBnFRdsi..    0.0000    0     0     0     0.00   0   -
+ 186 sekarsevil             5E6ro3Kinm..    0.0000    0     0     0     0.00   0   -
+ 187 kokaljntotes           5DmXf4FdKT..    0.0000    1     0     0     0.00   0   2026-12-20 00:16
+ 188 fhmylasan              5FzH5Tkijh..    0.0000    0     0     0     0.00   0   -
+ 189 puhakkamutisya         5CzTV8Rmpp..    0.0000    0     0     0     0.00   0   -
+ 190 gelaschpiyaa           5CkQdi24uu..    0.0000    0     0     0     0.00   0   -
+ 191 forsythcuervo          5CiMWj7VxB..    0.0000    0     0     0     0.00   0   -
+ 192 uisaiknnnnimai         5HBFUUwEAk..    0.0000    0     0     0     0.00   0   -
+ 193 philkazacatlan         5CDECvWUX9..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 194 leonidasarsovska       5CB6VXsU2b..    0.0000    0     1     0     0.00   0   2026-12-20 00:59
+ 195 kilarjyansorkhei       5Hag4CReKL..    0.0000    1     0     0     0.00   0   2026-12-20 01:06
+ 196 romaguerasjolund       5FgsnshoZm..    0.0000    0     0     0     0.00   0   -
+ 197 dijkmansint            5G6MqdbCpQ..    0.0000    1     0     0     0.00   0   2026-12-20 00:51
+ 198 clippertonayesha       5FC8jJWsZN..    0.0000    1     0     0     0.00   0   2026-12-20 00:43
+ 199 otlaltepecyeimy        5GRFUZrVrT..    0.0000    0     0     0     0.00   0   -
+ 200 mcconaghyelien         5CJDQheYuk..    0.0000    0     0     0     0.00   0   -
+ 201 imbaburadeviner        5DcNoa5LXk..    0.0000    1     0     0     0.00   0   2026-12-20 00:14
+ 202 mpaltatzecruz          5HR7Z3UFzx..    0.0000    0     0     0     0.00   0   -
+ 203 ilkimasturias          5EvFuv4nUW..    0.0000    0     0     0     0.00   0   -
+ 204 chiruamerico           5H6gHXFNFj..    0.0000    0     0     0     0.00   0   -
+ 205 hjarnarskavon          5D4woXxfov..    0.0000    0     0     0     0.00   0   -
+ 206 ossielashi             5FpVdQ518s..    0.0000    1     0     0     0.00   0   2026-12-20 01:54
+ 207 waderleherstal         5ESMfEZz63..    0.0000    1     0     0     0.00   0   2026-12-20 01:25
+ 208 matsesantonakos        5HEfe16BSP..    0.0000    0     0     0     0.00   0   -
+ 209 cliffbunak             5GZbdQNGvn..    0.0000    1     0     0     0.00   0   2026-12-20 00:36
+ 210 qiandongaimilios       5DvedNPHRa..    0.0000    1     0     0     0.00   0   2026-12-20 01:59
+ 211 kerichoklavins         5D4eRsfTX4..    0.0000    0     1     0     0.00   0   2026-12-20 00:27
+ 212 khatriblowick          5H1TFHLzC1..    0.0000    1     0     0     0.00   0   2026-12-20 00:36
+ 213 mumbamodric            5FKwEdkM9m..    0.0000    0     0     0     0.00   0   -
+ 214 katawixitwfyq          5FP7s2e1Sh..    0.0000    0     0     0     0.00   0   -
+ 215 partelnzrin            5Hgi15BYcs..    0.0000    1     0     0     0.00   0   2026-12-20 00:19
+ 216 roupakasderbal         5EFcFZepHt..    0.0000    1     0     0     0.00   0   2026-12-20 00:45
+ 217 levymakunga            5CaWMwsVx8..    0.0000    0     0     0     0.00   0   -
+ 218 gulhisarzeeuws         5EHKMTY6Sa..    0.0000    1     0     0     0.00   0   2026-12-20 01:24
+ 219 delaneypayyaaphr       5DtVcEomr6..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 220 mpademlalane           5Fmytjv9xo..    0.0000    0     0     0     0.00   0   -
+ 221 mafraqfearrai          5EZRgw6w3x..    0.0000    0     0     0     0.00   0   -
+ 222 mnshhsyddanmark        5DJVGRvBnr..    0.0000    0     0     0     0.00   0   -
+ 223 butkoviclaoithe        5GN4AyqtJj..    0.0000    0     0     0     0.00   0   -
+ 224 ombasasenegal          5HK4UGdRg1..    0.0000    1     0     0     0.00   0   2026-12-20 00:45
+ 225 fannlaugnabilatuk      5DHfSrysjB..    0.0000    0     0     0     0.00   0   -
+ 226 jnaabaasause           5HmdDJiXbh..    0.0000    1     0     0     0.00   0   2026-12-20 00:12
+ 227 puglisirezina          5Gb6jGrT2S..    0.0000    1     0     0     0.00   0   2026-12-20 00:07
+ 228 panaiotakolet          5D2jpuJca2..    0.0000    0     0     0     0.00   0   -
+ 229 boitanifulham          5HgfpKA5kG..    0.0000    0     1     0     0.00   0   2026-12-20 01:31
+ 230 khnrtleconte           5DSXvRvx8d..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 231 aichiazucena           5DcsaYCRHk..    0.0000    0     1     0     0.00   0   2026-12-20 01:23
+ 232 setyaspinka            5Dz7AYm3Pz..    0.0000    0     0     0     0.00   0   -
+ 233 adenikeuzer            5E1vK7YAs8..    0.0000    0     0     0     0.00   0   -
+ 234 lomaivitipopobawa      5H1GZEKVHY..    0.0000    0     0     0     0.00   0   -
+ 235 litomericedehmel       5GeLz1Lcz8..    0.0000    0     0     0     0.00   0   -
+ 236 magrathlemolang        5FqQnXT4oU..    0.0000    0     0     0     0.00   0   -
+ 237 osheagabhisa           5HTh1ahEsB..    0.0000    0     0     0     0.00   0   -
+ 238 eichmannqobustan       5ENSt9Zcsa..    0.0000    0     0     0     0.00   0   -
+ 239 kadazanibrahimov       5DbsXCnjDy..    0.0000    0     0     0     0.00   0   -
+ 240 angusolakunle          5CMFxis2SW..    0.0000    0     0     0     0.00   0   -
+ 241 caucanotburga          5GnKdjvMRo..    0.0000    1     1     0     0.00   0   2026-12-20 01:38
+ 242 pavarottihocine        5GssxfhkgC..    0.0000    0     0     0     0.00   0   -
+ 243 huysbruxelles          5FTtdwrjUP..    0.0000    0     0     0     0.00   0   -
+ 244 tsitskoveinbjorg       5Gs6b9evRf..    0.0000    0     0     0     0.00   0   -
+ 245 gyntaakuranko          5DqfiZ7BBe..    0.0000    0     0     0     0.00   0   -
+ 246 chairlebeau            5DHcb4UsWi..    0.0000    0     0     0     0.00   0   -
+ 247 bobbyewarren           5FEqxiZREj..    0.0000    0     0     0     0.00   0   -
+ 248 eryildizkazlu          5HBTcVTcNk..    0.0000    0     0     0     0.00   0   -
+ 249 damakawaviliian        5G3qYMyRBG..    0.0000    0     0     0     0.00   0   -
+ 250 zuleyxadrolet          5CkH5oMKWj..    0.0000    0     0     0     0.00   0   -
+ 251 peltolaribeira         5GeDMe5sGf..    0.0000    0     0     0     0.00   0   -
+ 252 demidenkobikwayo       5FZMWPqbLN..    0.0000    0     0     0     0.00   0   -
+ 253 diiptkukatja           5DqSCDjhf6..    0.0000    0     0     0     0.00   0   -
+ 254 mnybjarash             5G8t6kqtsJ..    0.0000    0     0     0     0.00   0   -
+ 255 novotaolaines          5DV1ZAVuxP..    0.0000    0     0     0     0.00   0   -
+ 256 alenburgyagowbyan      5CWzu9nhx5..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 257 gudfinnurnegeri        5CtwUCqtDm..    0.0000    1     0     0     0.00   0   2026-12-20 00:13
+ 258 mccaughangriesser      5HEzJipyHN..    0.0000    0     0     0     0.00   0   -
+ 259 hollauslimassa         5Cp7qwudAy..    0.0000    0     0     0     0.00   0   -
+ 260 entilaksnrocha         5E1MzE6bHT..    0.0000    0     0     0     0.00   0   -
+ 261 potiguarappitaa        5Ft81W6Bzz..    0.0000    0     0     0     0.00   0   -
+ 262 khundammaroon          5CgRBK4k3z..    0.0000    0     1     0     0.00   0   2026-12-20 01:05
+ 263 kimberlyarabela        5GJdKuoRK6..    0.0000    1     0     0     0.00   0   2026-12-17 20:18
+ 264 mercylinekonzo         5DjTQK8ypU..    0.0000    0     0     0     0.00   0   -
+ 265 linemeurant            5EvpukhofY..    0.0000    0     0     0     0.00   0   -
+ 266 maheswarabetawi        5Fa4bo88sV..    0.0000    0     1     0     0.00   0   2026-12-18 08:00
+ 267 ceylonkoboko           5HEhMh5scP..    0.0000    1     0     0     0.00   0   2026-12-20 00:18
+ 268 ayandabipaashaa        5HqzVEAnmX..    0.0000    1     0     0     0.00   0   2026-12-18 04:56
+ 269 macanesebarreda        5ExqntJUwL..    0.0000    0     0     0     0.00   0   -
+ 270 beginciaristea         5Ehc4H3pTK..    0.0000    0     1     0     0.00   0   2026-12-18 08:20
+ 271 zackariyavergerio      5CyFB6PJS9..    0.0000    1     0     0     0.00   0   2026-12-17 19:36
+ 272 thiesmcbrien           5F9ZEHSzcg..    0.0000    0     0     0     0.00   0   -
+ 273 spelaraajiiv           5EEtoQzyEu..    0.0000    0     1     0     0.00   0   2026-12-18 05:19
+ 274 hrrsthrwestern         5DFPCZ5oUK..    0.0000    0     0     0     0.00   0   -
+ 275 brabantwaltrade        5DTTMpu4qr..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 276 cemetibaure            5DApc6LGB2..    0.0000    0     0     0     0.00   0   -
+ 277 taizzhaamiiya          5EHJyWpUnd..    0.0000    0     0     0     0.00   0   -
+ 278 lolitasassari          5DJoPCccXc..    0.0000    1     0     0     0.00   0   2026-12-20 00:52
+ 279 atchyanokkas           5EqZXAyMbC..    0.0000    0     0     0     0.00   0   -
+ 280 eloyimaidana           5DRtELMNEt..    0.0000    0     1     0     0.00   0   2026-12-20 00:49
+ 281 wounkalanjos           5E9X6eJgyc..    0.0000    0     0     0     0.00   0   -
+ 282 ilongottselios         5DM4UnR8YJ..    0.0000    0     0     0     0.00   0   -
+ 283 schryverkatcha         5DLospEJQv..    0.0000    0     0     0     0.00   0   -
+ 284 iokhannatolowa         5DfaRVSRa9..    0.0000    0     0     0     0.00   0   -
+ 285 jaehyeoncatalan        5GWm1BJnyP..    0.0000    0     1     0     0.00   0   2026-12-20 01:51
+ 286 ombellatikhomir        5DWvqox7TM..    0.0000    0     1     0     0.00   0   2026-12-20 01:17
+ 287 sarlisevket            5ECihBNbsL..    0.0000    0     0     0     0.00   0   -
+ 288 nyamwangaweever        5GgpNXyB36..    0.0000    0     0     0     0.00   0   -
+ 289 kesalidesbunun         5DFyC75cgt..    0.0000    0     0     0     0.00   0   -
+ 290 schollmirsad           5Gzx72a8ns..    0.0000    0     0     0     0.00   0   -
+ 291 galdamessverres        5GE4XWLocT..    0.0000    0     0     0     0.00   0   -
+ 292 kaidipangiakiv         5Ew3LioU4k..    0.0000    1     0     0     0.00   0   2026-12-20 01:59
+ 293 juanmjollnirs          5DPHvwKWrA..    0.0000    0     1     0     0.00   0   2026-12-20 01:29
+ 294 nasabschindler         5DWsM7nJJH..    0.0000    0     0     0     0.00   0   -
+ 295 cluniesmorawa          5FHwHdri8v..    0.0000    0     0     0     0.00   0   -
+ 296 mazepaothel            5GTktTgC95..    0.0000    1     0     0     0.00   0   2026-12-20 00:07
+ 297 prdyumnarngils         5E1eGcorMR..    0.0000    0     0     0     0.00   0   -
+ 298 nyanekajlyl            5Gh5Rxpr1d..    0.0000    1     0     0     0.00   0   2026-12-20 00:57
+ 299 cremonesimahasu        5FCQy36xPq..    0.0000    1     0     0     0.00   0   2026-12-20 00:53
+ 300 uwanhlemke             5FbVEgn3WV..    0.0000    0     0     0     0.00   0   -
+ 301 aranguizheidbra        5DaQ7S9TEx..    0.0000    0     0     0     0.00   0   -
+ 302 miriamatidikelt        5HdNk7wkes..    0.0000    0     0     0     0.00   0   -
+ 303 antalovatehit          5G9Ccha8Jv..    0.0000    0     0     0     0.00   0   -
+ 304 verlkarnten            5HeH1kDGFb..    0.0000    1     0     0     0.00   0   2026-12-20 01:25
+ 305 colleenmacnelis        5HECqcXMDj..    0.0000    0     0     0     0.00   0   -
+ 306 yambetaydydyh          5Gsbp6is1D..    0.0000    1     0     0     0.00   0   2026-12-20 00:50
+ 307 dhuibhiriganga         5H9G14wxET..    0.0000    0     0     0     0.00   0   -
+ 308 azariahjeanette        5FcYAG9KTb..    0.0000    0     0     0     0.00   0   -
+ 309 lakshmidivision        5H443Hjb9A..    0.0000    0     0     0     0.00   0   -
+ 310 marecdingli            5CaRAgGTD7..    0.0000    0     0     0     0.00   0   -
+ 311 kudiyabekbay           5E5M8es7Jk..    0.0000    0     0     0     0.00   0   -
+ 312 escuintlapollie        5FcPzh2Tbq..    0.0000    1     0     0     0.00   0   2026-12-18 07:06
+ 313 epiegbadebo            5FZb8ExNwz..    0.0000    1     0     0     0.00   0   2026-12-18 03:13
+ 314 mandailingrasim        5E9ymhVHpo..    0.0000    0     0     0     0.00   0   -
+ 315 dagfinnurrchtkr        5Gusb9Hf2j..    0.0000    0     1     0     0.00   0   2026-12-20 01:41
+ 316 farhodovyogendr        5HHPKNkpNs..    0.0000    0     0     0     0.00   0   -
+ 317 gmgeetrans             5G8k7vNyTu..    0.0000    0     1     0     0.00   0   2026-12-18 07:47
+ 318 silondiletzotzil       5GVUE5YoZc..    0.0000    0     0     0     0.00   0   -
+ 319 zhuravelbutuanon       5GKTqm4RbY..    0.0000    1     0     0     0.00   0   2026-12-20 00:42
+ 320 zarizezubayr           5HLgziXWEh..    0.0000    0     0     0     0.00   0   -
+ 321 blidaslovakova         5EiE85aZnS..    0.0000    0     0     0     0.00   0   -
+ 322 duquecirkulane         5CFKp6EfYH..    0.0000    1     1     0     0.00   0   2026-12-20 00:19
+ 323 roditoutommaseo        5D3qNSc4oW..    0.0000    0     1     0     0.00   0   2026-12-20 01:15
+ 324 temboltskaryan         5GUn9p87oY..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 325 tetianakarekare        5F9nh3LAt3..    0.0000    0     0     0     0.00   0   -
+ 326 jaskolskisavinji       5Hgm9noVBN..    0.0000    0     0     0     0.00   0   -
+ 327 vjollcanzas            5Hb3xMguwP..    0.0000    0     0     0     0.00   0   -
+ 328 gilbertesefjarki       5FpnjyYdei..    0.0000    0     0     0     0.00   0   -
+ 329 olgeirsglobe           5HY8bbf6uc..    0.0000    0     0     0     0.00   0   -
+ 330 shakrohickey           5EZhcxYjQY..    0.0000    0     0     0     0.00   0   -
+ 331 guivinirajeshri        5EbbRCYeMM..    0.0000    1     0     0     0.00   0   2026-12-20 01:28
+ 332 ngitiarcher            5ELhpb8osY..    0.0000    0     0     0     0.00   0   -
+ 333 lazioakwesi            5E7pUEgCP7..    0.0000    0     0     0     0.00   0   -
+ 334 antonietakoneraw       5EN1TUcDV2..    0.0000    0     0     0     0.00   0   -
+ 335 gvtmncremona           5FxuqLmi2d..    0.0000    0     0     0     0.00   0   -
+ 336 lazariakunbarlang      5E1vhbvx4K..    0.0000    0     1     0     0.00   0   2026-12-20 01:43
+ 337 yeronggokbudun         5GYfeJZTAP..    0.0000    0     1     0     0.00   0   2026-12-20 00:38
+ 338 mbothoutujil           5EYpUMntpx..    0.0000    0     0     0     0.00   0   -
+ 339 bsvltsaoi              5G4ZZ1bCEH..    0.0000    0     0     0     0.00   0   -
+ 340 paccotrantanen         5Ck46hgrcK..    0.0000    1     0     0     0.00   0   2026-12-20 00:55
+ 341 abidjidoulame          5D4vEHU7JN..    0.0000    0     0     0     0.00   0   -
+ 342 hrobjartskebbi         5D5cXMc21J..    0.0000    0     0     0     0.00   0   -
+ 343 zaramobsnaayk          5Hg2F5cEGb..    0.0000    1     0     0     0.00   0   2026-12-20 01:03
+ 344 kaikenandini           5GCZ2BAS9R..    0.0000    0     0     0     0.00   0   -
+ 345 radinovickranjska      5GWBvsaydu..    0.0000    0     0     0     0.00   0   -
+ 346 slaskienatascha        5ELyT78EcU..    0.0000    0     0     0     0.00   0   -
+ 347 cassondrazhgenti       5EfGFAfQo8..    0.0000    0     0     0     0.00   0   -
+ 348 bogdanovwilayah        5D84TzLhue..    0.0000    0     1     0     0.00   0   2026-12-20 01:38
+ 349 gansuwisaar            5CUStr6cma..    0.0000    1     0     0     0.00   0   2026-12-20 01:47
+ 350 bouchesrvinnn          5FZH92vbPu..    0.0000    0     1     0     0.00   0   2026-12-20 00:17
+ 351 fdyyviolet             5F7ktS6trJ..    0.0000    1     1     0     0.00   0   2026-12-20 00:22
+ 352 vineyardhezekiah       5E3gh1JknX..    0.0000    0     1     0     0.00   0   2026-12-18 10:47
+ 353 teleormanantonella     5HNAch8MVD..    0.0000    0     0     0     0.00   0   -
+ 354 aatmeshkiddy           5EyKXkBcZ9..    0.0000    0     0     0     0.00   0   -
+ 355 dakarsauro             5DkqWd3Jdw..    0.0000    0     0     0     0.00   0   -
+ 356 smeetsnalca            5C5nRwH4MZ..    0.0000    0     0     0     0.00   0   -
+ 357 sheoininmombasa        5GtXZo7LSH..    0.0000    0     0     0     0.00   0   -
+ 358 umanetsadelakun        5CGfgv1Cpd..    0.0000    1     0     0     0.00   0   2026-12-20 01:41
+ 359 folettithorbergs       5HhYUK7Bgk..    0.0000    0     0     0     0.00   0   -
+ 360 mbalefriehus           5FNW6F5utE..    0.0000    0     0     0     0.00   0   -
+ 361 tombulufulop           5GN3Kee5Ut..    0.0000    0     1     0     0.00   0   2026-12-18 08:10
+ 362 nausikarisaralda       5EcSXbrB3W..    0.0000    0     0     0     0.00   0   -
+ 363 szekelyconbha          5EMabxeHbB..    0.0000    0     0     0     0.00   0   -
+ 364 niculinaconole         5D71DdkBnG..    0.0000    0     0     0     0.00   0   -
+ 365 grinsvenluciana        5ESatBSPNV..    0.0000    0     0     0     0.00   0   -
+ 366 maymebolger            5EKVqDxQbG..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 367 gingrasarisoy          5EYpFHUpC1..    0.0000    0     0     0     0.00   0   -
+ 368 muslimshybny           5CeWRaDvsq..    0.0000    1     0     0     0.00   0   2026-12-20 00:08
+ 369 kimachuabdalla         5EZPppGqjj..    0.0000    1     0     0     0.00   0   2026-12-18 06:45
+ 370 piarcoclenaghan        5CB4xffMmg..    0.0000    1     0     0     0.00   0   2026-12-20 01:19
+ 371 rozitekalamaras        5GjLqK6Hfa..    0.0000    0     0     0     0.00   0   -
+ 372 strattongarate         5EAGbPHKyA..    0.0000    0     0     0     0.00   0   -
+ 373 jackmangambian         5F9ryou95F..    0.0000    0     0     0     0.00   0   -
+ 374 ugartebutmas           5F4eCGciYW..    0.0000    0     0     0     0.00   0   -
+ 375 ingisolsipkaa          5FsUFm6Cm4..    0.0000    0     0     0     0.00   0   -
+ 376 olanderketel           5DkYJB5fsV..    0.0000    0     1     0     0.00   0   2026-12-20 01:04
+ 377 larensinahims          5FC8zDmb5T..    0.0000    0     0     0     0.00   0   -
+ 378 mhaadebhaiphong        5Hn6VqVqtw..    0.0000    0     1     0     0.00   0   2026-12-20 01:01
+ 379 ssrmitaacatawba        5GvFn89xGN..    0.0000    0     0     0     0.00   0   -
+ 380 caoimhintrajche        5CCgQhAwVx..    0.0000    1     0     0     0.00   0   2026-12-20 00:26
+ 381 treieromok             5CXmjV9hUY..    0.0000    1     0     0     0.00   0   2026-12-20 01:00
+ 382 melichermixtepec       5DDQckYvvw..    0.0000    0     0     0     0.00   0   -
+ 383 solhildurbykova        5HZD5oaWPP..    0.0000    0     1     0     0.00   0   2026-12-20 00:36
+ 384 allynpanjshayr         5ERLfwf6Lm..    0.0000    0     0     0     0.00   0   -
+ 385 ckrbrttiidyaartn       5GKDeQ1msq..    0.0000    0     1     0     0.00   0   2026-12-20 01:28
+ 386 echlimphlzehaan        5Cd8iV3Y3k..    0.0000    0     0     0     0.00   0   -
+ 387 mnggraajcotabato       5GjqVey46i..    0.0000    0     0     0     0.00   0   -
+ 388 sopistechokpaa         5FExfkH1yN..    0.0000    1     0     0     0.00   0   2026-12-20 01:22
+ 389 jaheemkwamtim          5D83opJTq4..    0.0000    0     0     0     0.00   0   -
+ 390 gredicakskaya          5E2LQzToR3..    0.0000    0     0     0     0.00   0   -
+ 391 jgdebshchedrin         5EhZWxYwMs..    0.0000    0     1     0     0.00   0   2026-12-20 01:45
+ 392 ethdsakdimoraid        5FmwxcFEhV..    0.0000    0     0     0     0.00   0   -
+ 393 piscatawaylindquist    5HjJxQS3Sg..    0.0000    0     0     0     0.00   0   -
+ 394 janayjirina            5H91mshot5..    0.0000    1     0     0     0.00   0   2026-12-20 00:20
+ 395 prachinaabir           5Gxpk4RU2n..    0.0000    0     0     0     0.00   0   -
+ 396 nyaturumedvedova       5DcrynZswe..    0.0000    0     1     0     0.00   0   2026-12-20 00:30
+ 397 skocjankrajnc          5H6ty4kjw3..    0.0000    0     0     0     0.00   0   -
+ 398 astetebrianain         5FTZGNiAhS..    0.0000    0     0     0     0.00   0   -
+ 399 wadjiguthirion         5CaQo7XL18..    0.0000    0     0     0     0.00   0   -
+ 400 phodrangrehorst        5DcH8pJbsh..    0.0000    0     0     0     0.00   0   -
+ 401 tsolakkleybrink        5FUN4jXV3j..    0.0000    0     0     0     0.00   0   -
+ 402 mbeyaduchene           5E1qabuQRq..    0.0000    0     0     0     0.00   0   -
+ 403 tandonmeriam           5E9wYuYaU8..    0.0000    0     1     0     0.00   0   2026-12-20 01:58
+ 404 vratsyanliyeva         5GF37gJD1Z..    0.0000    0     0     0     0.00   0   -
+ 405 strohkakabe            5Ft5EsUmF4..    0.0000    0     1     0     0.00   0   2026-12-20 01:32
+ 406 tassobelkadi           5DRPK7dKb6..    0.0000    0     0     0     0.00   0   -
+ 407 hailiosaneftcala       5Hou4bkhS4..    0.0000    0     0     0     0.00   0   -
+ 408 hicidhesevres          5Ey5195tJs..    0.0000    0     0     0     0.00   0   -
+ 409 trondmcconnell         5GvGs9kbvj..    0.0000    0     0     0     0.00   0   -
+ 410 awutuherranz           5EsQgnftq2..    0.0000    0     0     0     0.00   0   -
+ 411 bhjmnnteng             5DvkbY7Ejb..    0.0000    1     0     0     0.00   0   2026-12-17 21:36
+ 412 kanietrissbh           5ERwNwmGDk..    0.0000    0     1     0     0.00   0   2026-12-18 08:43
+ 413 nordestepetrea         5FqdHAnJF8..    0.0000    1     0     0     0.00   0   2026-12-20 00:24
+ 414 laskorybnicek          5EExx5rxdD..    0.0000    0     1     0     0.00   0   2026-12-20 01:41
+ 415 curielnaryn            5FKkGAgC5T..    0.0000    0     0     0     0.00   0   -
+ 416 annalenagulsevil       5HB9mDwTSL..    0.0000    0     0     0     0.00   0   -
+ 417 conceicaolfyfy         5E77RLrY1P..    0.0000    0     0     0     0.00   0   -
+ 418 ediergamale            5GL8MgnY2E..    0.0000    0     1     0     0.00   0   2026-12-20 01:23
+ 419 goromcuinn             5Fhb27GzsM..    0.0000    0     1     0     0.00   0   2026-12-20 00:14
+ 420 mogumchaudry           5EX7X4f9XV..    0.0000    0     0     0     0.00   0   -
+ 421 cecijbyly              5EqTH8w14m..    0.0000    0     0     0     0.00   0   -
+ 422 bolikakestachatyan     5GeeSg8JtE..    0.0000    0     0     0     0.00   0   -
+ 423 tetserretabrafi        5DkBX1t3oy..    0.0000    0     0     0     0.00   0   -
+ 424 habpanombogota         5D5U18pM3V..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 425 waremboriaymeric       5FuqELLyyT..    0.0000    0     0     0     0.00   0   -
+ 426 gundendeeny            5HEcV6HWDA..    0.0000    0     1     0     0.00   0   2026-12-20 00:50
+ 427 ateshyanvilgeirs       5F1hhEEmst..    0.0000    0     1     0     0.00   0   2026-12-20 01:12
+ 428 soaressvetlicic        5EHXwXbNfw..    0.0000    0     0     0     0.00   0   -
+ 429 berriosmlykh           5EHcv4V7Cp..    0.0000    0     0     0     0.00   0   -
+ 430 halambekosphaa         5GzdobDXnb..    0.0000    0     0     0     0.00   0   -
+ 431 goffinetgafraigh       5CQ63F32wo..    0.0000    0     1     0     0.00   0   2026-12-20 00:36
+ 432 dokholyanfier          5FNWaPr63w..    0.0000    0     0     0     0.00   0   -
+ 433 sitieneiditte          5Cwhq8B8LJ..    0.0000    0     1     0     0.00   0   2026-12-20 00:31
+ 434 tarokbarsegh           5CS3VnDtqJ..    0.0000    0     0     0     0.00   0   -
+ 435 ulisessibusiso         5ES1JAMsfN..    0.0000    0     0     0     0.00   0   -
+ 436 katakwimoravcova       5H48msZcVn..    0.0000    0     0     0     0.00   0   -
+ 437 prudencedirrane        5HmnbvnVKL..    0.0000    0     1     0     0.00   0   2026-12-20 00:20
+ 438 clumhainellsworth      5DFwfo7Nzw..    0.0000    0     0     0     0.00   0   -
+ 439 biwottakmacic          5DvQzGawRN..    0.0000    0     0     0     0.00   0   -
+ 440 laimbuemuzic           5CAqNwwBGh..    0.0000    0     0     0     0.00   0   -
+ 441 santoriocostela        5DiCstSLnH..    0.0000    0     0     0     0.00   0   -
+ 442 styvmaliah             5D9qpuuXGQ..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 443 rabbitteavtonomnyy     5DJCHj5S9e..    0.0000    0     0     0     0.00   0   -
+ 444 sauliteyansi           5FbXPAyL32..    0.0000    0     0     0     0.00   0   -
+ 445 brodyasaar             5GTPKxWRUP..    0.0000    0     0     0     0.00   0   -
+ 446 mymensinghclogherty    5HgctjTdmF..    0.0000    0     0     0     0.00   0   -
+ 447 frjyperugia            5ExwPAbvrX..    0.0000    0     0     0     0.00   0   -
+ 448 gautrekshercule        5EZancenpf..    0.0000    0     0     0     0.00   0   -
+ 449 harriettsupriyyaa      5DXGzEsrYQ..    0.0000    0     0     0     0.00   0   -
+ 450 bohuslavashailer       5Gy94AQqYR..    0.0000    0     0     0     0.00   0   -
+ 451 muthinimpigi           5CPVF6FVS8..    0.0000    0     0     0     0.00   0   -
+ 452 hortenciaiyayu         5Fxn9XsFyJ..    0.0000    0     0     0     0.00   0   -
+ 453 nntnnnalpes            5GZLJycdYw..    0.0000    0     0     0     0.00   0   -
+ 454 guangdongrvzn          5DtoYRpJD1..    0.0000    0     0     0     0.00   0   -
+ 455 pinillaeichinger       5HRMgo4E4t..    0.0000    1     0     0     0.00   0   2026-12-20 01:10
+ 456 guldunyadorze          5FxwnjhoZm..    0.0000    0     0     0     0.00   0   -
+ 457 orourkeceuppens        5EvuqiFMkr..    0.0000    0     0     0     0.00   0   -
+ 458 aslijanphoteine        5F4Y2261es..    0.0000    0     0     0     0.00   0   -
+ 459 vakarchuksalomons      5D2RyC1Nh4..    0.0000    0     0     0     0.00   0   -
+ 460 khrystyantoussaint     5Ff3ujnUUf..    0.0000    0     0     0     0.00   0   -
+ 461 linhildurmyrhsyn       5G6htfjZhd..    0.0000    0     0     0     0.00   0   -
+ 462 gonzagadvlb            5DdAZATzkB..    0.0000    0     0     0     0.00   0   -
+ 463 kyenjojorakhel         5Cah2q4DGQ..    0.0000    0     0     0     0.00   0   -
+ 464 fevroniiandebele       5CUKy6QVwo..    0.0000    0     0     0     0.00   0   -
+ 465 arunaschrudim          5G9H54YrxJ..    0.0000    0     1     0     0.00   0   2026-12-20 01:10
+ 466 nuwarapnnnimlr         5FZnsZoUgs..    0.0000    0     0     0     0.00   0   -
+ 467 muokidanfridur         5GKYDzP8Yj..    0.0000    0     1     0     0.00   0   2026-12-20 00:57
+ 468 arsenakebouillon       5FA1yeosYv..    0.0000    1     1     0     0.00   0   2026-12-20 00:05
+ 469 stusrhowzan            5GDUWctAKi..    0.0000    1     0     0     0.00   0   2026-12-17 20:20
+ 470 dalzielloureiro        5EccCEVvJ2..    0.0000    1     1     0     0.00   0   2026-12-20 01:40
+ 471 tolomakoflatun         5EjnWhAXRD..    0.0000    0     0     0     0.00   0   -
+ 472 kazukurulqdr           5Fe7uDVngx..    0.0000    0     1     0     0.00   0   2026-12-20 01:08
+ 473 buythiwaawelaun        5EEHucS65d..    0.0000    0     0     0     0.00   0   -
+ 474 lafayettephingoshe     5D7A7mbXjB..    0.0000    1     0     0     0.00   0   2026-12-20 00:09
+ 475 negidalgoldstein       5Gjt8y21Fb..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 476 beylermukhymr          5HmpVriFdf..    0.0000    0     1     0     0.00   0   2026-12-20 01:00
+ 477 tomasettibolongan      5DcsJpYhQW..    0.0000    0     0     0     0.00   0   -
+ 478 pinamulichen           5F1ww1kWHH..    0.0000    0     0     0     0.00   0   -
+ 479 peggyaralle            5FCVqiwFbH..    0.0000    1     0     0     0.00   0   2026-12-20 01:52
+ 480 deschenesyasti         5CnmMgSKE8..    0.0000    0     0     0     0.00   0   -
+ 481 scarlettvazquez        5HgSfvGrBA..    0.0000    0     0     0     0.00   0   -
+ 482 oxanaorchid            5HYGczwg8K..    0.0000    1     0     0     0.00   0   2026-12-20 00:42
+ 483 neshkaworrorra         5FJsVZH7dk..    0.0000    0     0     0     0.00   0   -
+ 484 brokpakereyr           5H6y1RzfE2..    0.0000    0     0     0     0.00   0   -
+ 485 maouchetiwi            5H1jbyDNVd..    0.0000    1     0     0     0.00   0   2026-12-20 01:16
+ 486 baguirmiginyas         5Fn5LyWk1V..    0.0000    0     0     0     0.00   0   -
+ 487 sigurdrifguaira        5HGXKjbPnz..    0.0000    0     0     0     0.00   0   -
+ 488 docquieriqlim          5H8qf3aXQ6..    0.0000    1     0     0     0.00   0   2026-12-20 01:29
+ 489 warminskoarroyo        5EpGrx9NGW..    0.0000    0     1     0     0.00   0   2026-12-20 00:45
+ 490 trostcollodi           5FWYmQv1bR..    0.0000    0     0     0     0.00   0   -
+ 491 uralivainio            5FRJ8ijNu9..    0.0000    1     0     0     0.00   0   2026-12-20 00:23
+ 492 ayphachrkaeja          5GeLyr1qJa..    0.0000    0     0     0     0.00   0   -
+ 493 iatsoohio              5GsUUQ44NK..    0.0000    0     1     0     0.00   0   2026-12-20 00:11
+ 494 sentrupertnessa        5Fk2Gn68WA..    0.0000    1     0     0     0.00   0   2026-12-20 01:10
+ 495 kayelisoloveva         5EnSX51zwd..    0.0000    0     1     0     0.00   0   2026-12-20 00:14
+ 496 prasastaabderaouf      5DzrpcfnJ3..    0.0000    0     0     0     0.00   0   -
+ 497 hautamakihimaali       5GHBXxQEqg..    0.0000    1     0     0     0.00   0   2026-12-20 01:27
+ 498 berksaynevis           5DyQ78ejs3..    0.0000    1     0     0     0.00   0   2026-12-20 01:58
+ 499 averkiidovydas         5GECnznH7n..    0.0000    0     1     0     0.00   0   2026-12-20 00:42
+ 500 vkeessvrimontesano     5FWYBs4Xfr..    0.0000    0     0     0     0.00   0   -
+ 501 pisutchavacano         5C7UnXMD6F..    0.0000    0     0     0     0.00   0   -
+ 502 kymanitoledo           5CKRc8Gtve..    0.0000    0     0     0     0.00   0   -
+ 503 teesaludagrun          5GAA2wxZXX..    0.0000    0     0     0     0.00   0   -
+ 504 listalinholiya         5FkQRQ72qY..    0.0000    1     0     0     0.00   0   2026-12-18 06:40
+ 505 tainoyuksel            5Exvci1NB6..    0.0000    0     0     0     0.00   0   -
+ 506 chobanyanoshima        5DYmHDVSzX..    0.0000    0     0     0     0.00   0   -
+ 507 elemagmungaka          5HEM3VATRL..    0.0000    1     0     0     0.00   0   2026-12-20 00:32
+ 508 drakefynwy             5GxgmvQmMZ..    0.0000    1     0     0     0.00   0   2026-12-20 00:44
+ 509 khawrmarcelina         5GbNZQhHbu..    0.0000    0     0     0     0.00   0   -
+ 510 harleneajimin          5GWXw6LNFh..    0.0000    0     0     0     0.00   0   -
+ 511 ivandickuthant         5DMG8fz4UP..    0.0000    0     0     0     0.00   0   -
+ 512 chanketedymh           5FBkCd8jxg..    0.0000    0     0     0     0.00   0   -
+ 513 mcaleenanjoselin       5FS3UC9Ehf..    0.0000    0     0     0     0.00   0   -
+ 514 adalmundsodisha        5FEXDzfb9x..    0.0000    0     0     0     0.00   0   -
+ 515 dambanghjaltis         5HDhb5TtjB..    0.0000    1     0     0     0.00   0   2026-12-20 01:32
+ 516 taliseknnnnki          5DWfUX2QhW..    0.0000    0     0     0     0.00   0   -
+ 517 rinconrhimov           5H3a1ZDtd2..    0.0000    0     0     0     0.00   0   -
+ 518 robbinsgotlands        5E2cfMbSa2..    0.0000    0     0     0     0.00   0   -
+ 519 iisakkivalman          5Dvh5q4QwM..    0.0000    1     0     0     0.00   0   2026-12-20 00:22
+ 520 jinjutamaragus         5FsZcTWk3X..    0.0000    0     0     0     0.00   0   -
+ 521 henrikapomares         5DX3Hqh9gd..    0.0000    0     0     0     0.00   0   -
+ 522 culturegrelod          5CiQPk62tw..    0.0000    0     0     0     0.00   0   -
+ 523 seyithanbangui         5HHEc6m9LN..    0.0000    0     0     0     0.00   0   -
+ 524 olnirschaitaly         5FMTzXse6s..    0.0000    0     0     0     0.00   0   -
+ 525 medicidrochia          5G9iET3CjK..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 526 louthmarisol           5GBc1SMYtP..    0.0000    0     0     0     0.00   0   -
+ 527 aslakururigina         5DHyLHWx1e..    0.0000    0     0     0     0.00   0   -
+ 528 kashifvermeil          5FP5z6w36A..    0.0000    1     0     0     0.00   0   2026-12-20 01:17
+ 529 liegeleloup            5FzyyJneq9..    0.0000    0     0     0     0.00   0   -
+ 530 florianacholiaa        5EqW4DdTiQ..    0.0000    0     0     0     0.00   0   -
+ 531 stigshinukh            5FZsZYJ72A..    0.0000    0     0     0     0.00   0   -
+ 532 baramuamandine         5G77MhTfbW..    0.0000    0     0     0     0.00   0   -
+ 533 ntorokocuirc           5GAFVWRPLe..    0.0000    1     0     0     0.00   0   2026-12-20 01:04
+ 534 mrziyymangochi         5E2y9hs9sT..    0.0000    0     0     0     0.00   0   -
+ 535 cathaoiriloko          5EFedeHo4A..    0.0000    0     0     0     0.00   0   -
+ 536 urviiikpeshi           5EU4ACQTtn..    0.0000    0     0     0     0.00   0   -
+ 537 konttinenthurrock      5CDvqawUqK..    0.0000    0     0     0     0.00   0   -
+ 538 commentnaditsa         5F6pNFNbG1..    0.0000    1     1     0     0.00   0   2026-12-20 00:50
+ 539 pskovskayaquiana       5D73hex4vR..    0.0000    0     0     0     0.00   0   -
+ 540 lakaleisudhaa          5HNKn2kHwu..    0.0000    1     0     0     0.00   0   2026-12-20 00:23
+ 541 pediingela             5HVV17jMGY..    0.0000    0     0     0     0.00   0   -
+ 542 bolandzebulon          5GifTtk27E..    0.0000    1     1     0     0.00   0   2026-12-20 00:33
+ 543 coricgarlali           5FvjgLxoNm..    0.0000    1     0     0     0.00   0   2026-12-20 01:32
+ 544 wymanbushoong          5Di9RAaThR..    0.0000    0     0     0     0.00   0   -
+ 545 ksidithkhamyang        5EjLWCeqP3..    0.0000    0     0     0     0.00   0   -
+ 546 paceyacoub             5DunThoWzF..    0.0000    0     0     0     0.00   0   -
+ 547 marahouetngkmkll       5DnHi7HbnW..    0.0000    0     0     0     0.00   0   -
+ 548 vezrifegaviria         5HdnBmzwCZ..    0.0000    1     0     0     0.00   0   2026-12-20 01:55
+ 549 gulayanitra            5En8gtAC1a..    0.0000    0     0     0     0.00   0   -
+ 550 solliljasirinanth      5Hj7owmyur..    0.0000    0     0     0     0.00   0   -
+ 551 lelijveldstamoules     5DY171aQJG..    0.0000    0     0     0     0.00   0   -
+ 552 kirkukbadikyan         5ERr5aaNt6..    0.0000    1     0     0     0.00   0   2026-12-20 01:16
+ 553 gwandaraphnnindr       5Ds7dAXc6Q..    0.0000    0     1     0     0.00   0   2026-12-18 12:34
+ 554 sgyrysettat            5Fq8c34t1N..    0.0000    1     0     0     0.00   0   2026-12-20 00:10
+ 555 tijsstann              5CTzLk2Eyy..    0.0000    0     0     0     0.00   0   -
+ 556 roshlovnepal           5FgjEJxB29..    0.0000    0     0     0     0.00   0   -
+ 557 jelsahlindau           5GJR6Wp36E..    0.0000    0     0     0     0.00   0   -
+ 558 emelierajasthan        5EjZzJNnfh..    0.0000    0     0     0     0.00   0   -
+ 559 lombodemianiuk         5G69DU1qsh..    0.0000    0     0     0     0.00   0   -
+ 560 williearabian          5FXFebUVEQ..    0.0000    0     0     0     0.00   0   -
+ 561 karmaliukgorovu        5CrqXjEAh5..    0.0000    0     0     0     0.00   0   -
+ 562 vampirskaanuta         5DxnxoJVcx..    0.0000    0     1     0     0.00   0   2026-12-20 00:11
+ 563 chileanavrelii         5DfZeSRzWk..    0.0000    1     0     0     0.00   0   2026-12-20 00:41
+ 564 coccibrindisi          5CJXrHJi8K..    0.0000    0     0     0     0.00   0   -
+ 565 orheijazeps            5HmiwHwN2c..    0.0000    0     0     0     0.00   0   -
+ 566 hadebemnjulaa          5CmCMcUyjU..    0.0000    1     0     0     0.00   0   2026-12-20 00:21
+ 567 zuravljovandresen      5EgG6ze4Cj..    0.0000    1     0     0     0.00   0   2026-12-20 00:52
+ 568 pansytuxinawa          5EowR7P35k..    0.0000    1     0     0     0.00   0   2026-12-17 21:04
+ 569 mbonjihye              5FZ5QXEv4R..    0.0000    0     0     0     0.00   0   -
+ 570 karcivazevidem         5DpjN2MExd..    0.0000    0     0     0     0.00   0   -
+ 571 razovsetaman           5ERiFzx6Eu..    0.0000    1     1     0     0.00   0   2026-12-20 01:14
+ 572 takatifugaoual         5DXnWnnfE4..    0.0000    1     0     0     0.00   0   2026-12-20 00:38
+ 573 deisighluwati          5CknCawN4L..    0.0000    0     0     0     0.00   0   -
+ 574 erkilicleidhinn        5FELgnkJma..    0.0000    1     0     0     0.00   0   2026-12-20 01:07
+ 575 aoibheannmarcelle      5GDrRVovx9..    0.0000    1     0     0     0.00   0   2026-12-18 05:47
+ 576 damyantilasgerdi       5HVyWeckaT..    0.0000    1     0     0     0.00   0   2026-12-20 01:23
+ 577 indraanisligo          5GwiH45zKk..    0.0000    1     0     0     0.00   0   2026-12-20 01:25
+ 578 srojgudur              5Grv5UCAB1..    0.0000    0     0     0     0.00   0   -
+ 579 sherrytrtr             5HTwxsAbBW..    0.0000    0     0     0     0.00   0   -
+ 580 barraqmoletai          5DS2pDuuPY..    0.0000    1     1     0     0.00   0   2026-12-20 00:40
+ 581 malmbergpaolucci       5GhhUCB16W..    0.0000    0     0     0     0.00   0   -
+ 582 sandelnawuri           5EZ9NBSumC..    0.0000    0     0     0     0.00   0   -
+ 583 irishommeren           5G1GumJ96M..    0.0000    0     0     0     0.00   0   -
+ 584 buendiaarokho          5DBRLYmETh..    0.0000    0     1     0     0.00   0   2026-12-18 08:54
+ 585 filogamoprof           5GRpA91e9Q..    0.0000    0     1     0     0.00   0   2026-12-18 10:57
+ 586 jessietundra           5F2ot6xxc5..    0.0000    1     0     0     0.00   0   2026-12-17 18:47
+ 587 theologianezihi        5EzcSsWxxx..    0.0000    0     0     0     0.00   0   -
+ 588 sngraamkuanhua         5EYnPsgo2j..    0.0000    1     0     0     0.00   0   2026-12-20 00:41
+ 589 pedroulknngkai         5EDsCMKGeZ..    0.0000    0     1     0     0.00   0   2026-12-20 01:29
+ 590 espiritobioleta        5EHaGMvf4o..    0.0000    1     0     0     0.00   0   2026-12-20 01:17
+ 591 punsiriromuald         5EQdb36PJj..    0.0000    1     1     0     0.00   0   2026-12-20 01:10
+ 592 laceynencho            5F9gbiMzw7..    0.0000    1     0     0     0.00   0   2026-12-20 00:31
+ 593 pcvraajbalangao        5CLxzBYupH..    0.0000    0     0     0     0.00   0   -
+ 594 ancizarcaerphilly      5CiZYERxPW..    0.0000    0     0     0     0.00   0   -
+ 595 alladianvytautas       5CiQ6VPYn4..    0.0000    0     0     0     0.00   0   -
+ 596 roussegorbunov         5D8FnKtPoa..    0.0000    0     0     0     0.00   0   -
+ 597 saehildurdyris         5EJtpz6Qfa..    0.0000    0     0     0     0.00   0   -
+ 598 malxazmiahuatlan       5DaDG9bjaC..    0.0000    0     0     0     0.00   0   -
+ 599 dijimjurisson          5FhY8vCMTQ..    0.0000    0     0     0     0.00   0   -
+ 600 salamancatutty         5GKkzas8LK..    0.0000    0     0     0     0.00   0   -
+ 601 bananahadhlairt        5FTSvme7G9..    0.0000    0     0     0     0.00   0   -
+ 602 taneshalogba           5FhJLXHeEU..    0.0000    0     0     0     0.00   0   -
+ 603 ralphhereward          5EJVGpNi7V..    0.0000    0     0     0     0.00   0   -
+ 604 cenancalderdale        5FboBHqYyd..    0.0000    1     0     0     0.00   0   2026-12-20 00:45
+ 605 grigoryanreitbauer     5Ev8L8Y1Z8..    0.0000    0     0     0     0.00   0   -
+ 606 fribourgcurcumia       5EL2WsReTo..    0.0000    0     0     0     0.00   0   -
+ 607 stanfordkayfejyan      5DqpFreeg9..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 608 botosanikauppila       5F4KiaHMDK..    0.0000    0     0     0     0.00   0   -
+ 609 holohologunnel         5EEtWGovxt..    0.0000    0     0     0     0.00   0   -
+ 610 pangutaranprtijnyaa    5FFEMXRfsi..    0.0000    0     0     0     0.00   0   -
+ 611 abrorovmurupi          5Fnx44vuQc..    0.0000    0     0     0     0.00   0   -
+ 612 shivaniantique         5DqRC7xL34..    0.0000    0     1     0     0.00   0   2026-12-20 00:39
+ 613 yildizvcumti           5EkZ3i2nx9..    0.0000    0     0     0     0.00   0   -
+ 614 hyeonsugnzima          5Cm9ovdfYE..    0.0000    0     0     0     0.00   0   -
+ 615 sfaxkrajicek           5F1LstJMhw..    0.0000    0     1     0     0.00   0   2026-12-20 01:14
+ 616 guderuus               5CoLRXGzzk..    0.0000    0     0     0     0.00   0   -
+ 617 taajmhdy               5F9kfBJi1z..    0.0000    0     0     0     0.00   0   -
+ 618 kervillepujol          5GHYDnEGkk..    0.0000    0     0     0     0.00   0   -
+ 619 cochabambamukbile      5DHdYQGTid..    0.0000    1     0     0     0.00   0   2026-12-20 01:15
+ 620 namibiantekecan        5Car5bgm24..    0.0000    0     0     0     0.00   0   -
+ 621 tayyipanatole          5EpuiL4sUc..    0.0000    0     1     0     0.00   0   2026-12-20 00:04
+ 622 jandaiksawery          5CzFs5mMeF..    0.0000    0     0     0     0.00   0   -
+ 623 marinettebenusova      5FcHgN8sTZ..    0.0000    0     0     0     0.00   0   -
+ 624 giolittidominican      5EsraWUNmA..    0.0000    0     0     0     0.00   0   -
+ 625 gossiauxenna           5FWoEVFHJ4..    0.0000    0     0     0     0.00   0   -
+ 626 cagneyhettner          5Gsd12bSbu..    0.0000    1     0     0     0.00   0   2026-12-20 00:47
+ 627 pechelivasiuk          5CamLtuumZ..    0.0000    0     1     0     0.00   0   2026-12-20 01:08
+ 628 berkahngurage          5DAGWjUWfL..    0.0000    0     0     0     0.00   0   -
+ 629 sikkimesekurucova      5EJQyZLc7x..    0.0000    0     0     0     0.00   0   -
+ 630 coronieadelusi         5DoFZTe4wM..    0.0000    0     0     0     0.00   0   -
+ 631 pnhscomoe              5E9a7jrnMS..    0.0000    0     0     0     0.00   0   -
+ 632 klepacovamentawai      5HHBKm3wXc..    0.0000    0     0     0     0.00   0   -
+ 633 kinnunenkapriman       5Hoz2ZyWaP..    0.0000    0     0     0     0.00   0   -
+ 634 jakartalydvr           5DqoijqAUG..    0.0000    1     0     0     0.00   0   2026-12-20 01:02
+ 635 yandjibarafionnula     5EoM8Zkghu..    0.0000    0     0     0     0.00   0   -
+ 636 illiagulf              5EUyePrDNB..    0.0000    0     1     0     0.00   0   2026-12-20 01:12
+ 637 brieresentani          5EhKECXBCG..    0.0000    0     0     0     0.00   0   -
+ 638 kantolaratnapura       5GrpPpg69a..    0.0000    0     0     0     0.00   0   -
+ 639 mullinsmacallen        5HMj1sX2AR..    0.0000    0     0     0     0.00   0   -
+ 640 shchiliankakamega      5DkadURkkb..    0.0000    1     0     0     0.00   0   2026-12-20 01:10
+ 641 krapinskokoskela       5CkPgHULrJ..    0.0000    0     0     0     0.00   0   -
+ 642 markrundoorty          5HMnkMetoJ..    0.0000    0     0     0     0.00   0   -
+ 643 kowiaizohr             5FduGZib8T..    0.0000    0     0     0     0.00   0   -
+ 644 umaiyrcimokhtar        5FRxjZjYrf..    0.0000    0     0     0     0.00   0   -
+ 645 pilipenkoikaranggal    5G47DbebJ6..    0.0000    1     0     0     0.00   0   2026-12-20 01:01
+ 646 mondolmzoneli          5HbRMb2S1Y..    0.0000    0     0     0     0.00   0   -
+ 647 varysveinmar           5H9LL2EC45..    0.0000    0     0     0     0.00   0   -
+ 648 qabilkramarova         5Gmsjf44CX..    0.0000    0     0     0     0.00   0   -
+ 649 maxwelchumphon         5GBfHipQu1..    0.0000    0     0     0     0.00   0   -
+ 650 ojiambopernambuco      5Gdb5KAMxp..    0.0000    0     0     0     0.00   0   -
+ 651 irunguiatseniuk        5FAFA1h7eC..    0.0000    0     0     0     0.00   0   -
+ 652 monagasingiridur       5EbuB946qH..    0.0000    0     0     0     0.00   0   -
+ 653 samataocomni           5D7amsNcUi..    0.0000    0     0     0     0.00   0   -
+ 654 wallonnesompisi        5EyHP6BRKn..    0.0000    0     0     0     0.00   0   -
+ 655 llanospamosu           5HQkZKyBQk..    0.0000    0     1     0     0.00   0   2026-12-20 00:20
+ 656 boyajyanmundang        5G9xTbtdYC..    0.0000    1     0     0     0.00   0   2026-12-20 00:49
+ 657 hermundurbarasana      5Gc2fcV5CC..    0.0000    0     0     0     0.00   0   -
+ 658 zebircephaswii         5EVQfyfWsV..    0.0000    0     0     0     0.00   0   -
+ 659 osgairfomicheva        5D9yFxXDED..    0.0000    1     0     0     0.00   0   2026-12-20 01:23
+ 660 mutheejalsa            5GT8uzM6wa..    0.0000    1     0     0     0.00   0   2026-12-20 01:03
+ 661 solmarsgaibandha       5EeVeZw6tF..    0.0000    1     0     0     0.00   0   2026-12-20 01:30
+ 662 karaamatkhwayrung      5EUC5n6HDH..    0.0000    0     0     0     0.00   0   -
+ 663 qbyllkssmnn            5FHQMkakhs..    0.0000    0     0     0     0.00   0   -
+ 664 kayagunobirdar         5CDqUBeAX7..    0.0000    0     0     0     0.00   0   -
+ 665 mcleoddelphine         5DL9tw2cSL..    0.0000    0     0     0     0.00   0   -
+ 666 svistunvasavi          5HjcCWv3FM..    0.0000    0     0     0     0.00   0   -
+ 667 wahlbergturung         5EygokERdw..    0.0000    0     0     0     0.00   0   -
+ 668 hoceimathorcail        5GLE5jJzKK..    0.0000    0     0     0     0.00   0   -
+ 669 drjytavringer          5HXwB6aZmc..    0.0000    0     0     0     0.00   0   -
+ 670 sireniklaarse          5D7zh9aty9..    0.0000    0     0     0     0.00   0   -
+ 671 darleenyaygir          5FptuHCqsF..    0.0000    1     0     0     0.00   0   2026-12-20 00:46
+ 672 vergarapesse           5FWHENykqe..    0.0000    0     0     0     0.00   0   -
+ 673 isackcajun             5D7SAq682u..    0.0000    0     0     0     0.00   0   -
+ 674 rmoolwadikali          5E93HYSA2G..    0.0000    1     1     0     0.00   0   2026-12-20 01:51
+ 675 pochetmikava           5D9huBfEsS..    0.0000    0     0     0     0.00   0   -
+ 676 iitaasaaoscan          5FR2McBePx..    0.0000    0     0     0     0.00   0   -
+ 677 ilijicbrem             5DrE2GrbCh..    0.0000    0     0     0     0.00   0   -
+ 678 karwithataliyah        5GpBwTx2rg..    0.0000    0     0     0     0.00   0   -
+ 679 conaltahu              5FpjghZg49..    0.0000    0     0     0     0.00   0   -
+ 680 minetwaneci            5H8fh9sV9x..    0.0000    0     0     0     0.00   0   -
+ 681 imronovmintil          5CFPZgbVeH..    0.0000    1     0     0     0.00   0   2026-12-18 03:55
+ 682 marinocvetka           5DSVeXMciY..    0.0000    0     0     0     0.00   0   -
+ 683 wolayttahutton         5CAM996TaQ..    0.0000    0     0     0     0.00   0   -
+ 684 guekedousybilla        5CSkfBDGZQ..    0.0000    0     0     0     0.00   0   -
+ 685 luhuestay              5FU4yZNiNb..    0.0000    1     0     0     0.00   0   2026-12-20 00:22
+ 686 lyricysyk              5GBvyj6Qks..    0.0000    0     0     0     0.00   0   -
+ 687 ganguluerlings         5DgcqWL22U..    0.0000    0     0     0     0.00   0   -
+ 688 geirhvatslassila       5D74pLtadp..    0.0000    0     0     0     0.00   0   -
+ 689 baltinsmaulana         5D2SbRSQaG..    0.0000    0     0     0     0.00   0   -
+ 690 ixcatecbotic           5GRsUbM8Cp..    0.0000    0     1     0     0.00   0   2026-12-20 01:53
+ 691 oruanengetich          5HikR4Ds4t..    0.0000    0     0     0     0.00   0   -
+ 692 anmatyerrefratsil      5Epnmm29dn..    0.0000    0     1     0     0.00   0   2026-12-20 00:42
+ 693 bourquinmser           5HdvDtA4JX..    0.0000    0     1     0     0.00   0   2026-12-20 01:53
+ 694 nvymndubasari          5CPV2m1CDx..    0.0000    0     0     0     0.00   0   -
+ 695 suwijukjinotega        5D8WkDPToS..    0.0000    1     0     0     0.00   0   2026-12-20 00:59
+ 696 horjululhassaa         5GprMNxEka..    0.0000    0     0     0     0.00   0   -
+ 697 marianovasirzad        5E6zZQsYcQ..    0.0000    0     0     0     0.00   0   -
+ 698 maphalalakamang        5FetYMLsMm..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 699 chlefsaoraidhe         5HB4s5LJTY..    0.0000    1     0     0     0.00   0   2026-12-20 01:26
+ 700 rohrmoserveles         5GTsv7dYjG..    0.0000    0     0     0     0.00   0   -
+ 701 bamideleionut          5EFLLkCsFg..    0.0000    1     0     0     0.00   0   2026-12-20 00:45
+ 702 gelanganishaa          5FnFC6Ytw2..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 703 issaaktarifit          5DLUSUbhqQ..    0.0000    0     0     0     0.00   0   -
+ 704 roartykhouribga        5E4AVip65e..    0.0000    0     0     0     0.00   0   -
+ 705 lissypodvelka          5HZCoNtQCf..    0.0000    0     0     0     0.00   0   -
+ 706 stalderastthor         5DqXKttzPq..    0.0000    0     0     0     0.00   0   -
+ 707 bonsukadeniuk          5G6JSCsWN1..    0.0000    0     0     0     0.00   0   -
+ 708 lovrongelima           5E9MZHJGoB..    0.0000    1     0     0     0.00   0   2026-12-20 00:19
+ 709 erbaytwty              5GUaVBTnz5..    0.0000    0     1     0     0.00   0   2026-12-20 00:55
+ 710 ilurizecaoimhe         5GvJwqmD8n..    0.0000    0     0     0     0.00   0   -
+ 711 lnkranzvaigzne         5CJoG2JNyR..    0.0000    1     0     0     0.00   0   2026-12-20 00:52
+ 712 zaprianmarlise         5Eyq11F68z..    0.0000    0     0     0     0.00   0   -
+ 713 hundiskoyukon          5CDEdf1iJc..    0.0000    0     1     0     0.00   0   2026-12-20 00:37
+ 714 torrijosshabunda       5Fk2gdoAPU..    0.0000    0     0     0     0.00   0   -
+ 715 aikkiyaapopxaze        5F2E9NayB9..    0.0000    0     1     0     0.00   0   2026-12-20 00:55
+ 716 ogbuehievtim           5Dr7yCKUc3..    0.0000    0     0     0     0.00   0   -
+ 717 bentssandaun           5HfsDWiybL..    0.0000    0     0     0     0.00   0   -
+ 718 gorklualuo             5D32o9LDxU..    0.0000    1     0     0     0.00   0   2026-12-20 01:51
+ 719 culukizesuhonen        5E9pEsEdxi..    0.0000    0     0     0     0.00   0   -
+ 720 yapesefrederico        5CnK8FhwgD..    0.0000    0     0     0     0.00   0   -
+ 721 hagenesesinyen         5DXnRmPvdr..    0.0000    0     0     0     0.00   0   -
+ 722 geshotumkurt           5FXPWFZcVJ..    0.0000    1     0     0     0.00   0   2026-12-20 01:49
+ 723 saonegurucrnn          5HX8jaa9jQ..    0.0000    0     0     0     0.00   0   -
+ 724 thabakjartan           5HhSohADFK..    0.0000    0     0     0     0.00   0   -
+ 725 mabaaleaatvnnn         5E9tcBmGRC..    0.0000    0     0     0     0.00   0   -
+ 726 arguagri               5EAcVsChht..    0.0000    0     1     0     0.00   0   2026-12-18 12:46
+ 727 mushereabosede         5Hn4zSkBtr..    0.0000    0     0     0     0.00   0   -
+ 728 glavorbishjit          5HeLKEB7YB..    0.0000    1     0     0     0.00   0   2026-12-20 01:45
+ 729 thitikulabajanyan      5CoCCh4yh4..    0.0000    0     0     0     0.00   0   -
+ 730 sepatumishr            5Df9xnV3n2..    0.0000    0     1     0     0.00   0   2026-12-20 00:31
+ 731 mattilarejang          5CJgcQDw4H..    0.0000    0     0     0     0.00   0   -
+ 732 kirvalizecanet         5GEU9WSdYL..    0.0000    0     1     0     0.00   0   2026-12-18 11:24
+ 733 arayapiemontese        5GNBFgcB96..    0.0000    0     0     0     0.00   0   -
+ 734 turkishgalenos         5DHh7zKFYC..    0.0000    0     1     0     0.00   0   2026-12-20 01:57
+ 735 edkhyingerato          5CyZmVfSkt..    0.0000    0     0     0     0.00   0   -
+ 736 prokofiitracey         5Eyic7TSvW..    0.0000    0     0     0     0.00   0   -
+ 737 fattehcahyono          5CY8rdGRoF..    0.0000    0     0     0     0.00   0   -
+ 738 enkphngsangarita       5CiG23yn6o..    0.0000    0     0     0     0.00   0   -
+ 739 hastykurrama           5HY7AKqUC1..    0.0000    0     0     0     0.00   0   -
+ 740 plymouthucgul          5DPpG2i7TY..    0.0000    0     0     0     0.00   0   -
+ 741 vezinaselepet          5GsDf6wpEE..    0.0000    0     1     0     0.00   0   2026-12-20 00:11
+ 742 burnellkuot            5FF9dtnheZ..    0.0000    0     0     0     0.00   0   -
+ 743 lkmaalihnacak          5DPvs1Xk7g..    0.0000    0     0     0     0.00   0   -
+ 744 nebraskamikitiuk       5Fy48Zd5Sy..    0.0000    0     0     0     0.00   0   -
+ 745 vinhsherwood           5FRMMx6ttk..    0.0000    0     0     0     0.00   0   -
+ 746 soykanonkar            5E7CzYfgJc..    0.0000    0     0     0     0.00   0   -
+ 747 lukacovangbee          5HK5rnhoa4..    0.0000    0     0     0     0.00   0   -
+ 748 milovanokpe            5GgrvyTR52..    0.0000    1     0     0     0.00   0   2026-12-20 00:19
+ 749 oleksandrrespublika    5E1k7NcaHT..    0.0000    1     0     0     0.00   0   2026-12-20 00:45
+ 750 yurttasaustralia       5CfMyP3AwF..    0.0000    1     0     0     0.00   0   2026-12-20 00:11
+ 751 seoulalcee             5G1FEuFqpc..    0.0000    0     0     0     0.00   0   -
+ 752 valievanateni          5E7zTWKAJW..    0.0000    0     1     0     0.00   0   2026-12-20 01:26
+ 753 aahuujaarolant         5HoysRj5EF..    0.0000    0     0     0     0.00   0   -
+ 754 rubikovaarunima        5EyHNtg2VX..    0.0000    0     0     0     0.00   0   -
+ 755 dorchaighpeipsiaare    5DqMNcJdeF..    0.0000    0     0     0     0.00   0   -
+ 756 tafurichipewyan        5DFy5AXwVA..    0.0000    0     0     0     0.00   0   -
+ 757 panosyanmzee           5CXZHGPNgY..    0.0000    0     0     0     0.00   0   -
+ 758 eaineligio             5DPviJfLmk..    0.0000    0     0     0     0.00   0   -
+ 759 aatiyrciinnu           5GW6o81R42..    0.0000    1     0     0     0.00   0   2026-12-20 00:23
+ 760 shuaditkhristina       5GTyf8AM3o..    0.0000    0     0     0     0.00   0   -
+ 761 pawneestenlund         5EfLv2dehm..    0.0000    0     0     0     0.00   0   -
+ 762 karikaritirane         5Feemh19Lx..    0.0000    1     0     0     0.00   0   2026-12-20 01:09
+ 763 oshodinara             5F4WHa3DyY..    0.0000    0     0     0     0.00   0   -
+ 764 siwelehummus           5CPqP8jFNR..    0.0000    0     0     0     0.00   0   -
+ 765 eyveigboiardo          5HNoYY9d4Y..    0.0000    0     0     0     0.00   0   -
+ 766 vilakaziamto           5FxbT9QNkQ..    0.0000    1     0     0     0.00   0   2026-12-20 00:14
+ 767 cruzenoderald          5F6afHSoKc..    0.0000    0     0     0     0.00   0   -
+ 768 kiogoraeganyan         5CtA2iuUzc..    0.0000    0     0     0     0.00   0   -
+ 769 hrappsjasmani          5E1axNCn6W..    0.0000    0     0     0     0.00   0   -
+ 770 aklanmoricova          5FviwBCgtD..    0.0000    1     0     0     0.00   0   2026-12-20 00:45
+ 771 teulingngardi          5G47QV1S7r..    0.0000    0     0     0     0.00   0   -
+ 772 kourweogoaukusti       5HEq3sFK56..    0.0000    0     0     0     0.00   0   -
+ 773 jannikaesposito        5Dhz1ct3bf..    0.0000    0     1     0     0.00   0   2026-12-20 01:19
+ 774 giesstrupp             5FCCvFhxEp..    0.0000    1     0     0     0.00   0   2026-12-20 00:35
+ 775 jangshungaurica        5CoPD214EN..    0.0000    0     1     0     0.00   0   2026-12-20 01:41
+ 776 tarasovabenova         5F4gXLSUKW..    0.0000    0     0     0     0.00   0   -
+ 777 cherriesamxaraze       5DhxUV3pnX..    0.0000    0     0     0     0.00   0   -
+ 778 daantanaitheodis       5CyKe4XHZn..    0.0000    0     0     0     0.00   0   -
+ 779 charltonokon           5DoSzUu4ez..    0.0000    0     0     0     0.00   0   -
+ 780 doratheatangney        5EWVR4kQu9..    0.0000    0     0     0     0.00   0   -
+ 781 subrnnnnfaita          5CaU7kLxrr..    0.0000    0     1     0     0.00   0   2026-12-20 00:20
+ 782 bhavikazulbiye         5GnSGqLRxV..    0.0000    0     0     0     0.00   0   -
+ 783 gamhnainmirgan         5DiA4Yq1Bc..    0.0000    0     0     0     0.00   0   -
+ 784 yangumsimola           5DCb9t8JxZ..    0.0000    0     0     0     0.00   0   -
+ 785 viennegarobbio         5EnC3VydbV..    0.0000    0     0     0     0.00   0   -
+ 786 preciousbaarlaa        5E1okiUCty..    0.0000    0     1     0     0.00   0   2026-12-20 00:07
+ 787 knezevicsinaloa        5CuC7oP3T3..    0.0000    0     0     0     0.00   0   -
+ 788 oreliaalexande         5HL8tv79Tj..    0.0000    1     0     0     0.00   0   2026-12-20 01:09
+ 789 neathhritik            5FCCFif1CG..    0.0000    0     0     0     0.00   0   -
+ 790 avpyrtanahmerah        5CrMLw5CWU..    0.0000    0     1     0     0.00   0   2026-12-20 01:48
+ 791 alfthorkampot          5CrSGej1KU..    0.0000    0     0     0     0.00   0   -
+ 792 thorelfurbeliakov      5C7epUCZAv..    0.0000    0     1     0     0.00   0   2026-12-20 01:43
+ 793 dagaariivarsson        5HMzhn4QNS..    0.0000    0     0     0     0.00   0   -
+ 794 treikhomas             5Hor9QQF9f..    0.0000    1     0     0     0.00   0   2026-12-20 01:40
+ 795 shefadrbl              5FghNEdA5H..    0.0000    0     0     0     0.00   0   -
+ 796 gostivargaurang        5HRNZbS77c..    0.0000    0     0     0     0.00   0   -
+ 797 diptalepki             5CQBrvi3qE..    0.0000    0     0     0     0.00   0   -
+ 798 willempasquale         5FnC5UJWWq..    0.0000    0     1     0     0.00   0   2026-12-20 01:06
+ 799 marusicbudapest        5C7N3eFB69..    0.0000    0     1     0     0.00   0   2026-12-20 02:00
+ 800 onyangoamharic         5Dr3U3Z9Gs..    0.0000    0     0     0     0.00   0   -
+ 801 adigegustaaf           5DvKNDh2ef..    0.0000    0     1     0     0.00   0   2026-12-20 00:33
+ 802 canizaresbasket        5EhGK7bAr8..    0.0000    0     0     0     0.00   0   -
+ 803 vernerifaliscan        5CPnK9Le4Z..    0.0000    0     0     0     0.00   0   -
+ 804 abiponmushtariy        5F6mwn3xwm..    0.0000    0     0     0     0.00   0   -
+ 805 olimpiandravograd      5HGSq3ksd6..    0.0000    0     0     0     0.00   0   -
+ 806 gussiegeworgyan        5F7SHBZGkj..    0.0000    0     0     0     0.00   0   -
+ 807 paluchpuare            5EeEfBs2WY..    0.0000    0     1     0     0.00   0   2026-12-20 01:23
+ 808 kipkemboimnnimukil     5Fgc2EUaoN..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 809 mammiehagbardur        5CorM684a3..    0.0000    0     0     0     0.00   0   -
+ 810 hainanmwaka            5Gxenm5yRy..    0.0000    0     0     0     0.00   0   -
+ 811 kouilougalvarino       5FEaMWPm6Z..    0.0000    0     1     0     0.00   0   2026-12-20 01:50
+ 812 burtscherdufie         5Gc3oPf8tE..    0.0000    0     0     0     0.00   0   -
+ 813 ovadiapuspa            5CoNyyH2pD..    0.0000    0     0     0     0.00   0   -
+ 814 danangtogoyo           5HTJUhB9SP..    0.0000    1     0     0     0.00   0   2026-12-20 01:12
+ 815 majdanovaumanakaina    5DqRX1cRMD..    0.0000    0     0     0     0.00   0   -
+ 816 bestgrimsnes           5DPWytwDC2..    0.0000    0     0     0     0.00   0   -
+ 817 australesstepanka      5GiqUg8NAa..    0.0000    0     0     0     0.00   0   -
+ 818 euanthiasarvarov       5FNYSLpoSr..    0.0000    0     0     0     0.00   0   -
+ 819 carmodymcvicker        5F6txGGQcm..    0.0000    0     1     0     0.00   0   2026-12-20 01:09
+ 820 galbeedoddfreyja       5CSFbXNkqb..    0.0000    0     1     0     0.00   0   2026-12-20 01:25
+ 821 ajlunjokela            5DcYVPjTpy..    0.0000    0     0     0     0.00   0   -
+ 822 finkovasandhu          5FhEJBnHN1..    0.0000    0     0     0     0.00   0   -
+ 823 maramacournane         5FjyoWC1D8..    0.0000    0     0     0     0.00   0   -
+ 824 ulcinjkahinu           5FnxePzxcu..    0.0000    1     0     0     0.00   0   2026-12-20 00:23
+ 825 yuwanadanko            5Fy3o84w3Y..    0.0000    0     0     0     0.00   0   -
+ 826 jeffereylipkovo        5Ene6euvUP..    0.0000    0     0     0     0.00   0   -
+ 827 cinnamonskalvian       5DaL7tuqrm..    0.0000    0     0     0     0.00   0   -
+ 828 kyivdiinbndhu          5FxU9crncE..    0.0000    0     1     0     0.00   0   2026-12-20 01:53
+ 829 binaadumoulin          5F6ZfvLZFu..    0.0000    0     0     0     0.00   0   -
+ 830 deniseero              5GpGNA6xCB..    0.0000    0     0     0     0.00   0   -
+ 831 nicaiseayautla         5EegcGZHrq..    0.0000    1     0     0     0.00   0   2026-12-20 00:50
+ 832 yekoraneveu            5EoGZh22RQ..    0.0000    0     0     0     0.00   0   -
+ 833 nvraajrhafayel         5C81ufi7WP..    0.0000    0     0     0     0.00   0   -
+ 834 mihirsalerno           5Cqbc86ZvS..    0.0000    0     0     0     0.00   0   -
+ 835 muthambibaklan         5HgpU8ccmj..    0.0000    0     0     0     0.00   0   -
+ 836 tsiompanepietra        5HRAA8PKpY..    0.0000    0     0     0     0.00   0   -
+ 837 snaatngestel           5CXUCNhefT..    0.0000    1     0     0     0.00   0   2026-12-20 00:42
+ 838 gruagainmalyangapa     5DcF7vtR93..    0.0000    0     0     0     0.00   0   -
+ 839 palestineemmitt        5GTKRxQEfP..    0.0000    1     0     0     0.00   0   2026-12-18 06:07
+ 840 gokhanmhmdly           5DKbzLUnVP..    0.0000    0     0     0     0.00   0   -
+ 841 kosadleabdinoor        5FWtPMfMAw..    0.0000    0     0     0     0.00   0   -
+ 842 belfasttvorimir        5CUPdzVrEH..    0.0000    0     0     0     0.00   0   -
+ 843 salierisehwi           5HNcRAa134..    0.0000    0     0     0     0.00   0   -
+ 844 muhammetwoleu          5FyfKNCXtm..    0.0000    0     0     0     0.00   0   -
+ 845 hovhannesrvishrii      5EJbxwUmvK..    0.0000    0     0     0     0.00   0   -
+ 846 onditiblanchie         5H3aAkhTxp..    0.0000    0     1     0     0.00   0   2026-12-18 04:10
+ 847 ericesirwin            5Fug3Bg8Rs..    0.0000    0     0     0     0.00   0   -
+ 848 ampuerourblikova       5EkQtXcQU8..    0.0000    0     0     0     0.00   0   -
+ 849 tujiamuthike           5FCYNDD1VM..    0.0000    0     0     0     0.00   0   -
+ 850 elinmundsfrzdq         5EWqVUsvq7..    0.0000    0     0     0     0.00   0   -
+ 851 kumarbhagyolonda       5EZ1MTCD6i..    0.0000    0     0     0     0.00   0   -
+ 852 bisayasachar           5CwjxqWZVs..    0.0000    0     1     0     0.00   0   2026-12-20 01:21
+ 853 ososofalkis            5HC5JsiABw..    0.0000    0     0     0     0.00   0   -
+ 854 lakehalvukovarsko      5G4QSdqAZS..    0.0000    0     0     0     0.00   0   -
+ 855 duardiasi              5Cu8m5tEnA..    0.0000    0     0     0     0.00   0   -
+ 856 oostveendibo           5HmQiKTTbt..    0.0000    1     0     0     0.00   0   2026-12-20 01:12
+ 857 beyenssabane           5EpxMd4meL..    0.0000    0     0     0     0.00   0   -
+ 858 fischbachmalawian      5C7ucx25o2..    0.0000    0     0     0     0.00   0   -
+ 859 clodomirolepontic      5DLaa4dKsL..    0.0000    0     0     0     0.00   0   -
+ 860 ataurangunnlaug        5HDoNSXCPi..    0.0000    0     1     0     0.00   0   2026-12-20 00:20
+ 861 kaninuwabeate          5HCGqK6DTa..    0.0000    0     1     0     0.00   0   2026-12-18 12:06
+ 862 pontusmessina          5H9VXfGPZi..    0.0000    0     0     0     0.00   0   -
+ 863 chloiemekhala          5Dk3GWp91J..    0.0000    1     0     0     0.00   0   2026-12-20 01:37
+ 864 ebriegruson            5FRyZ8cRNA..    0.0000    0     0     0     0.00   0   -
+ 865 ukrainegoethem         5GEnxfWsfR..    0.0000    1     0     0     0.00   0   2026-12-20 01:46
+ 866 miquelonecker          5CVPsdZ1qw..    0.0000    0     0     0     0.00   0   -
+ 867 klizanovakanowit       5DcHybsZjD..    0.0000    0     0     0     0.00   0   -
+ 868 lapierremirror         5H5ahfrN7s..    0.0000    1     0     0     0.00   0   2026-12-20 01:46
+ 869 kaningrahnefill        5Dxn5bhMZ4..    0.0000    0     0     0     0.00   0   -
+ 870 einermomare            5EHnoWD7We..    0.0000    0     0     0     0.00   0   -
+ 871 helyndengese           5GyJrcXggb..    0.0000    1     0     0     0.00   0   2026-12-18 06:44
+ 872 culhanegrechanik       5G4cE67SNs..    0.0000    0     1     0     0.00   0   2026-12-18 11:46
+ 873 wilkersonprey          5Cy9JhCu2E..    0.0000    0     0     0     0.00   0   -
+ 874 svecchaakimora         5DCzf1i5XP..    0.0000    0     1     0     0.00   0   2026-12-20 01:27
+ 875 ortizoplotnica         5GUgYPoHMj..    0.0000    1     0     0     0.00   0   2026-12-20 01:37
+ 876 ayoolahendriks         5CFy7THeHU..    0.0000    0     2     0     0.00   0   2026-12-20 00:55
+ 877 becharjendekova        5Gmfc25SpV..    0.0000    1     0     0     0.00   0   2026-12-20 00:22
+ 878 thordatziortze         5Foqu9rEmd..    0.0000    0     0     0     0.00   0   -
+ 879 chimweramelania        5GRYFusyhA..    0.0000    0     0     0     0.00   0   -
+ 880 ingjaldurmacuna        5FjpsEGqH7..    0.0000    0     0     0     0.00   0   -
+ 881 polubiarakide          5CeVL2oKXe..    0.0000    0     1     0     0.00   0   2026-12-18 12:05
+ 882 tomiczoque             5Dwn5erZjs..    0.0000    1     0     0     0.00   0   2026-12-20 01:16
+ 883 veniaminnassou         5FEvMX1xtQ..    0.0000    1     1     0     0.00   0   2026-12-20 00:40
+ 884 narvaezdiethelm        5E6sWUEJnK..    0.0000    0     0     0     0.00   0   -
+ 885 southwestanthoula      5Cc9X73qXw..    0.0000    1     0     0     0.00   0   2026-12-18 07:21
+ 886 rosbjorgsoffici        5CPTuAddxu..    0.0000    0     0     0     0.00   0   -
+ 887 gneistidigmbr          5Gmi4BJTzP..    0.0000    0     0     0     0.00   0   -
+ 888 errachidiashlmh        5DbcGPf6Le..    0.0000    0     0     0     0.00   0   -
+ 889 snaebjortiremaze       5F7oHoZKvY..    0.0000    0     0     0     0.00   0   -
+ 890 ouemelambot            5FVWRq2RN7..    0.0000    0     0     0     0.00   0   -
+ 891 rcchiraallzoglu        5HkFmBmo6D..    0.0000    0     0     0     0.00   0   -
+ 892 francaisesgultkin      5CnuRMXfvc..    0.0000    0     0     0     0.00   0   -
+ 893 verboomabate           5HJU4LnYzE..    0.0000    1     0     0     0.00   0   2026-12-20 00:51
+ 894 vyskovhauffer          5Dz8A8vdfu..    0.0000    0     0     0     0.00   0   -
+ 895 botswanaulfkells       5DWwNHwKd3..    0.0000    0     0     0     0.00   0   -
+ 896 sadikikorupun          5G2Wzfjtma..    0.0000    0     1     0     0.00   0   2026-12-20 01:08
+ 897 pohnpeihipolito        5G8mAe5NeK..    0.0000    1     0     0     0.00   0   2026-12-20 01:53
+ 898 nkabindemenges         5FJZBxmStd..    0.0000    0     0     0     0.00   0   -
+ 899 patiencebullock        5HbBEMTWqA..    0.0000    0     1     0     0.00   0   2026-12-20 00:20
+ 900 rudzitisolalla         5CfnRMvv8N..    0.0000    0     0     0     0.00   0   -
+ 901 ipikoverdier           5H1rwieXFU..    0.0000    1     0     0     0.00   0   2026-12-18 06:58
+ 902 poslonrahambuu         5GdVa5g3P4..    0.0000    0     2     0     0.00   0   2026-12-20 13:07
+ 903 mojcamilitsa           5DAqjgBGat..    0.0000    0     1     0     0.00   0   2026-12-20 01:04
+ 904 rangeloveochagain      5Cwt12P55d..    0.0000    0     0     0     0.00   0   -
+ 905 juwallaer              5FBakmodTK..    0.0000    1     0     0     0.00   0   2026-12-20 00:16
+ 906 sorsogonacarkan        5HBLAw3iH7..    0.0000    0     0     0     0.00   0   -
+ 907 viklundukaan           5GHaWzD7FE..    0.0000    1     0     0     0.00   0   2026-12-20 00:13
+ 908 styrbjornyuan          5EHhtFgvKR..    0.0000    0     0     0     0.00   0   -
+ 909 chanikanmiyuru         5H9CeBi7xv..    0.0000    0     0     0     0.00   0   -
+ 910 merzouguigundhild      5EoErYp61i..    0.0000    0     1     0     0.00   0   2026-12-20 00:24
+ 911 ruzickovakofyar        5Exiq5Ct3d..    0.0000    0     0     0     0.00   0   -
+ 912 walletsigurpall        5Hb16BzjeF..    0.0000    0     1     0     0.00   0   2026-12-20 00:37
+ 913 gummakreye             5FELYmdKDk..    0.0000    0     0     0     0.00   0   -
+ 914 gokcehubmann           5GNyVSmejW..    0.0000    0     0     0     0.00   0   -
+ 915 sorokinaziara          5HBW1zw7PD..    0.0000    0     0     0     0.00   0   -
+ 916 urhoboentrrdii         5Fx7x9AuKL..    0.0000    0     0     0     0.00   0   -
+ 917 makhanyabaie           5HPjvA5kaB..    0.0000    1     0     0     0.00   0   2026-12-20 01:17
+ 918 texasalfonsina         5GVLt81gpw..    0.0000    0     0     0     0.00   0   -
+ 919 kirillovaarrarnta      5CrNBHQ8xU..    0.0000    0     1     0     0.00   0   2026-12-18 10:24
+ 920 muvaffakyelogu         5CG5NPmDZn..    0.0000    0     0     0     0.00   0   -
+ 921 alsaceduguay           5H6zCWNo8t..    0.0000    0     0     0     0.00   0   -
+ 922 shkoderjomo            5FBrY44amD..    0.0000    0     0     0     0.00   0   -
+ 923 duruozsudiati          5FZUMgB15c..    0.0000    0     1     0     0.00   0   2026-12-20 01:23
+ 924 todaknnmlr             5Ct6ZEeHa1..    0.0000    0     0     0     0.00   0   -
+ 925 yashasvikereta         5DCUaJzvJq..    0.0000    0     0     0     0.00   0   -
+ 926 airoranmenelaos        5GWTcuStoW..    0.0000    0     0     0     0.00   0   -
+ 927 ketumlappas            5GjW8Yqd38..    0.0000    0     1     0     0.00   0   2026-12-18 12:46
+ 928 dionnenagar            5EJLfn1dCQ..    0.0000    0     0     0     0.00   0   -
+ 929 zagurimlomp            5ExrXr1P8q..    0.0000    0     0     0     0.00   0   -
+ 930 nyindukotryna          5E1CHcXeWA..    0.0000    0     0     0     0.00   0   -
+ 931 cupickirya             5GxFYvbwMj..    0.0000    1     0     0     0.00   0   2026-12-20 01:41
+ 932 fraukeradvardur        5DYN2ZLMJt..    0.0000    0     0     0     0.00   0   -
+ 933 klaernstomskaya        5EmzqTukGc..    0.0000    1     0     0     0.00   0   2026-12-20 01:33
+ 934 israelitrottier        5EfKtvyWT6..    0.0000    0     0     0     0.00   0   -
+ 935 alorbernfried          5CtQH6tq2W..    0.0000    0     0     0     0.00   0   -
+ 936 liverottiambakich      5F3bZFzH12..    0.0000    0     0     0     0.00   0   -
+ 937 austmarsgagashe        5EmUtKD5dQ..    0.0000    0     0     0     0.00   0   -
+ 938 grguriceskil           5GDJvnN1hF..    0.0000    0     0     0     0.00   0   -
+ 939 kanagawakiiru          5EwymYLLBR..    0.0000    0     0     0     0.00   0   -
+ 940 houariarkansas         5DVGQyoKdL..    0.0000    1     0     0     0.00   0   2026-12-20 00:24
+ 941 barcelonanadeau        5GAEdyAfHH..    0.0000    0     0     0     0.00   0   -
+ 942 nbibyliesjars          5DMqc1VJJN..    0.0000    0     1     0     0.00   0   2026-12-20 01:34
+ 943 iablenkaupmnnnyuu      5DGBR2VfxR..    0.0000    0     0     0     0.00   0   -
+ 944 iranerpelding          5HbWmxLXYM..    0.0000    0     0     0     0.00   0   -
+ 945 nachkomcalinney        5GCw7a9WKE..    0.0000    0     0     0     0.00   0   -
+ 946 dubhlaighmanipur       5GkenAy7ja..    0.0000    0     1     0     0.00   0   2026-12-18 08:01
+ 947 parisianijaaj          5ETmhYoxgk..    0.0000    0     0     0     0.00   0   -
+ 948 ferragamonatans        5GFXKRWoVb..    0.0000    0     1     0     0.00   0   2026-12-20 13:07
+ 949 vordsdovud             5F3RCCqKwD..    0.0000    1     0     0     0.00   0   2026-12-20 00:49
+ 950 stoletkavebjorg        5GUv1svV7X..    0.0000    1     0     0     0.00   0   2026-12-20 00:50
+ 951 duplekfito             5CiHmLX7nf..    0.0000    0     0     0     0.00   0   -
+ 952 prmodzabarnii          5EK7JBz1ky..    0.0000    0     1     0     0.00   0   2026-12-20 00:43
+ 953 bozerkmorell           5Fz3t8yhq3..    0.0000    0     0     0     0.00   0   -
+ 954 hermakudmali           5Hn9jj9tpv..    0.0000    0     1     0     0.00   0   2026-12-18 08:05
+ 955 davitazeoparinde       5HcWUxktXA..    0.0000    0     0     0     0.00   0   -
+ 956 mehdiqulumapholoba     5CiNZrDxPM..    0.0000    0     0     0     0.00   0   -
+ 957 pierettelalzar         5ESeHEEzCy..    0.0000    0     1     0     0.00   0   2026-12-18 12:02
+ 958 reavyleiria            5GGajHoizA..    0.0000    0     0     0     0.00   0   -
+ 959 dongoranmaoil          5EmGXv7hcS..    0.0000    0     0     0     0.00   0   -
+ 960 prokopcvetkovic        5DYvy7ZbyZ..    0.0000    0     0     0     0.00   0   -
+ 961 kaphiresajaria         5EvCrhmPUZ..    0.0000    0     0     0     0.00   0   -
+ 962 baleriaheraldo         5D53n4XKg5..    0.0000    1     1     0     0.00   0   2026-12-20 00:19
+ 963 magritlayakha          5FHEWv3CKP..    0.0000    0     0     0     0.00   0   -
+ 964 kpessijnty             5G3qochvxJ..    0.0000    1     1     0     0.00   0   2026-12-20 01:45
+ 965 chiringljutomer        5Gm3BpN97g..    0.0000    0     0     0     0.00   0   -
+ 966 klausengitxsan         5DMaHG6GZc..    0.0000    0     0     0     0.00   0   -
+ 967 badimayarosars         5E4icnfHoM..    0.0000    1     0     0     0.00   0   2026-12-18 05:23
+ 968 orkneygulcin           5CSvW24HPL..    0.0000    0     0     0     0.00   0   -
+ 969 corralesargobba        5CKVW8qgoj..    0.0000    1     0     0     0.00   0   2026-12-17 20:19
+ 970 mukrumesabettin        5FtYZegAHJ..    0.0000    0     0     0     0.00   0   -
+ 971 maithyamanangba        5Fcd32s2Za..    0.0000    0     0     0     0.00   0   -
+ 972 kwartemaaacheron       5GWkHz4vr2..    0.0000    0     0     0     0.00   0   -
+ 973 moulinssofie           5CMufLnP9C..    0.0000    0     0     0     0.00   0   -
+ 974 byrnesanenii           5F7iGCHehF..    0.0000    0     0     0     0.00   0   -
+ 975 inioluwahalab          5CpNXEeh7v..    0.0000    0     0     0     0.00   0   -
+ 976 orgaosmandalos         5Da7LpHons..    0.0000    0     0     0     0.00   0   -
+ 977 gunndoramundis         5CSan7s5Wg..    0.0000    0     0     0     0.00   0   -
+ 978 ovlikyenele            5CrhrRqATi..    0.0000    0     0     0     0.00   0   -
+ 979 nopalajobaaydaa        5CgHwL3XUs..    0.0000    1     0     0     0.00   0   2026-12-20 01:50
+ 980 ahantaelko             5E4wzEK16p..    0.0000    0     0     0     0.00   0   -
+ 981 brmnsileibi            5HSyDUAhdw..    0.0000    1     1     0     0.00   0   2026-12-20 00:36
+ 982 mazarakessaghatel      5CkNY6cwKK..    0.0000    0     0     0     0.00   0   -
+ 983 kaskeancumsud          5FNKqZxgta..    0.0000    0     1     0     0.00   0   2026-12-20 00:28
+ 984 ottomanmaryati         5CrFxxJF6b..    0.0000    1     0     0     0.00   0   2026-12-18 05:49
+ 985 kimaragangshtpthii     5Hiqth1uj9..    0.0000    0     0     0     0.00   0   -
+ 986 ahterbronder           5GqHYMMXd9..    0.0000    0     0     0     0.00   0   -
+ 987 isekiridmitrieva       5H4JVLaYjq..    0.0000    0     0     0     0.00   0   -
+ 988 marleighsierra         5DhuxnwewS..    0.0000    0     2     0     0.00   0   2026-12-20 01:51
+ 989 fhionainisar           5FTebNdbZm..    0.0000    0     0     0     0.00   0   -
+ 990 kazimeprouse           5GNTJbKtcN..    0.0000    0     1     0     0.00   0   2026-12-18 09:16
+ 991 heintzeyasir           5EeZJB4tdV..    0.0000    0     0     0     0.00   0   -
+ 992 hoofsmet               5EecQy3uyq..    0.0000    0     0     0     0.00   0   -
+ 993 legranddanaher         5EPLsTa6Hq..    0.0000    1     0     0     0.00   0   2026-12-17 20:31
+ 994 vidhyaanovakova        5F1viBnVQV..    0.0000    0     0     0     0.00   0   -
+ 995 bukharicjunyeong       5CgbRpQ7vX..    0.0000    1     0     0     0.00   0   2026-12-20 01:12
+ 996 manzinipurwanto        5GmDUrxgdj..    0.0000    0     0     0     0.00   0   -
+ 997 andorfularboleda       5Hj8Q7bA6T..    0.0000    0     0     0     0.00   0   -
+ 998 martineaucengiz        5Fj2XvGUHg..    0.0000    1     1     0     0.00   0   2026-12-20 00:33
+ 999 merlavkadlec           5D8GHFrUx2..    0.0000    0     0     0     0.00   0   -
+1000 kovalenkopavelek       5GpeoEUKR1..    0.0000    0     0     0     0.00   0   -

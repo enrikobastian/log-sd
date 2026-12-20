@@ -1,0 +1,63 @@
+{
+ "info": {
+  "dibuat": "2026-12-20 20:52:56",
+  "sumber": "https://testnet.flopscan.io",
+  "total": 3
+ },
+ "faucet1": [
+  {
+   "alamat": "5Ek3sveudavDkYhPqWHiJvv2wUqrqsn1GLSgRuitJ5RX1mrY",
+   "saldo": 13.56923,
+   "nonce": 1,
+   "tx": 1,
+   "dibuat": "2026-12-18 18:46",
+   "channel": 1,
+   "settled": 1,
+   "miner_paid": 0.51,
+   "miner": 1,
+   "escrow": 94,
+   "escrow_flop": 23.8813,
+   "nama": "ubbisonikaa",
+   "n": 1,
+   "t": "2026-12-20 20:51:36"
+  },
+  {
+   "alamat": "5CcDdaytyt5QbGySYEzWxqSS3NHDajY36dW59sTCTPGmrnTZ",
+   "channel": 1,
+   "settled": 1,
+   "miner_paid": 0.51,
+   "miner": 1,
+   "escrow": 94,
+   "escrow_flop": 23.8813,
+   "nama": "sonagavessie",
+   "n": 2,
+   "t": "2026-12-20 20:52:21"
+  },
+  {
+   "alamat": "5CuzmE5VK1QuNFNk7QccJZmVGPFJ1Gzkad2YhWfq4DL3Vqf2",
+   "saldo": 2.834435,
+   "nonce": 2,
+   "tx": 2,
+   "dibuat": "2026-12-18 19:04",
+   "channel": 1,
+   "settled": 0,
+   "miner_paid": 0.0,
+   "miner": 1,
+   "escrow": 94,
+   "escrow_flop": 23.8813,
+   "nama": "zenagrizzo",
+   "n": 3,
+   "t": "2026-12-20 20:52:56"
+  }
+ ],
+ "faucet2": [],
+ "faucet3": [],
+ "faucet4": [],
+ "faucet5": [],
+ "faucet6": [],
+ "faucet7": [],
+ "faucet8": [],
+ "faucet9": [],
+ "faucet10": [],
+ "faucet11": []
+}

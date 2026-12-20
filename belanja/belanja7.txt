@@ -1,7 +1,0 @@
-BELANJA7 | sumber: https://github.com/enrikobastian/belanja-sd/blob/main/belanja7/BELANJA7.txt
-disalin g.py 2026-12-20 20:28 | wallet 1000 | OK 0 | gagal 0 | FLOP 0.00
-------------------------------------------------------------
-BELANJA7 | update 2026-12-20 17:39:05
-total wallet: 1000 | aksi tercatat: 0 | sukses: 0 | hari ini: 0
-terbaru di atas
-

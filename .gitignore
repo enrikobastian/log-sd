@@ -1,0 +1,6 @@
+# kredensial -- JANGAN pernah masuk repo publik
+proxy.txt
+scan_cache.jsonl
+__pycache__/
+*.pyc
+.env

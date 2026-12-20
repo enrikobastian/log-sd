@@ -1,0 +1,7 @@
+BELANJA3 | sumber: https://github.com/enrikobastian/belanja-sd/blob/main/belanja3/BELANJA3.txt
+disalin g.py 2026-12-20 20:24 | wallet 1000 | OK 0 | gagal 0 | FLOP 0.00
+------------------------------------------------------------
+BELANJA3 | update 2026-12-20 17:39:05
+total wallet: 1000 | aksi tercatat: 0 | sukses: 0 | hari ini: 0
+terbaru di atas
+

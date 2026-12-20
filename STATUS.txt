@@ -1,24 +1,24 @@
-STATUS PUSAT LOG | 2026-12-20 20:24:39
+STATUS PUSAT LOG | 2026-12-20 20:25:30
 repo pusat: https://github.com/enrikobastian/log-sd
 satu baris per akun; sumber = repo log masing-masing akun
 
 === FAUCET ===
 akun        wallet     OK  gagal        FLOP  hari ini        update
-faucet1       1000      0      0        0.00  siap belanja  17 mnt lalu
-faucet2       1000    220   1313     1100.00          0 OK  11 mnt lalu
-faucet3       1000     90     44      450.00          0 OK  11 mnt lalu
-faucet4       1000    101     58      505.00          0 OK  11 mnt lalu
-faucet5       1000     69     43      345.00          0 OK  11 mnt lalu
-faucet6       1000    351    173     1755.00        143 OK  11 mnt lalu
-faucet7       1000     18     11       90.00          0 OK  11 mnt lalu
-faucet8       1000      0      0        0.00          0 OK  11 mnt lalu
-faucet9       1000      0      0        0.00          0 OK  11 mnt lalu
-faucet10      1000      0      0        0.00          0 OK  11 mnt lalu
-faucet11      1000    280    109     1400.00         24 OK  11 mnt lalu
+faucet1       1000    247   1583     1270.00  siap belanja  18 mnt lalu
+faucet2       1000    220   1313     1100.00          0 OK  12 mnt lalu
+faucet3       1000     90     44      450.00          0 OK  12 mnt lalu
+faucet4       1000    101     58      505.00          0 OK  12 mnt lalu
+faucet5       1000     69     43      345.00          0 OK  12 mnt lalu
+faucet6       1000    351    173     1755.00        143 OK  12 mnt lalu
+faucet7       1000     18     11       90.00          0 OK  12 mnt lalu
+faucet8       1000      0      0        0.00          0 OK  12 mnt lalu
+faucet9       1000      0      0        0.00          0 OK  12 mnt lalu
+faucet10      1000      0      0        0.00          0 OK  12 mnt lalu
+faucet11      1000    280    109     1400.00         24 OK  12 mnt lalu
 
 === BELANJA ===
 akun        wallet     OK  gagal        FLOP  hari ini        update
-belanja1         0      1      1        0.51      1 sukses  2 jam lalu
+belanja1      1000      1      1        0.51      1 sukses  2 jam lalu
 belanja2      1000      0      0        0.00             -  2 jam lalu
 belanja3      1000      0      0        0.00             -  2 jam lalu
 belanja4      1000      0      0        0.00             -  2 jam lalu

@@ -1,5 +1,5 @@
 BELANJA1 | sumber: https://github.com/enrikobastian/belanja-sd/blob/main/belanja1/BELANJA1.txt
-disalin g.py 2026-12-20 20:24 | wallet 0 | OK 1 | gagal 1 | FLOP 0.51
+disalin g.py 2026-12-20 20:25 | wallet 1000 | OK 1 | gagal 1 | FLOP 0.51
 ------------------------------------------------------------
 BELANJA1 | update 2026-12-20 17:39:39
 hari ini: sukses 1 | gagal 1 | belum diverifikasi 0 | ke miner 0.51 | grant 0.00 | fee hangus ±1.53

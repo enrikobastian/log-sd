@@ -3,7 +3,7 @@
 Satu tempat untuk melihat 11 akun faucet + 11 akun belanja.
 Tiap akun menulis lognya sendiri; `g.py` mengumpulkan lalu menaruh salinannya di sini.
 
-update: 2026-12-20 20:25:30
+update: 2026-12-20 20:28:13
 
 - faucet : 1,376 klaim OK / 3,334 gagal | FLOP masuk 6915.00
 - belanja: 1 aksi sukses / 1 gagal | FLOP keluar 0.51
@@ -13,17 +13,17 @@ update: 2026-12-20 20:25:30
 
 | akun | wallet | OK | gagal | FLOP | hari ini | update | log |
 |---|---|---|---|---|---|---|---|
-| faucet1 | 1,000 | 247 | 1,583 | 1270.00 | siap belanja | 18 mnt lalu | [buka](faucet/faucet1.txt) |
-| faucet2 | 1,000 | 220 | 1,313 | 1100.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet2.txt) |
-| faucet3 | 1,000 | 90 | 44 | 450.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet3.txt) |
-| faucet4 | 1,000 | 101 | 58 | 505.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet4.txt) |
-| faucet5 | 1,000 | 69 | 43 | 345.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet5.txt) |
-| faucet6 | 1,000 | 351 | 173 | 1755.00 | 143 OK | 12 mnt lalu | [buka](faucet/faucet6.txt) |
-| faucet7 | 1,000 | 18 | 11 | 90.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet7.txt) |
-| faucet8 | 1,000 | 0 | 0 | 0.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet8.txt) |
-| faucet9 | 1,000 | 0 | 0 | 0.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet9.txt) |
-| faucet10 | 1,000 | 0 | 0 | 0.00 | 0 OK | 12 mnt lalu | [buka](faucet/faucet10.txt) |
-| faucet11 | 1,000 | 280 | 109 | 1400.00 | 24 OK | 12 mnt lalu | [buka](faucet/faucet11.txt) |
+| faucet1 | 1,000 | 247 | 1,583 | 1270.00 | siap belanja | 21 mnt lalu | [buka](faucet/faucet1.txt) |
+| faucet2 | 1,000 | 220 | 1,313 | 1100.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet2.txt) |
+| faucet3 | 1,000 | 90 | 44 | 450.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet3.txt) |
+| faucet4 | 1,000 | 101 | 58 | 505.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet4.txt) |
+| faucet5 | 1,000 | 69 | 43 | 345.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet5.txt) |
+| faucet6 | 1,000 | 351 | 173 | 1755.00 | 143 OK | 15 mnt lalu | [buka](faucet/faucet6.txt) |
+| faucet7 | 1,000 | 18 | 11 | 90.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet7.txt) |
+| faucet8 | 1,000 | 0 | 0 | 0.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet8.txt) |
+| faucet9 | 1,000 | 0 | 0 | 0.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet9.txt) |
+| faucet10 | 1,000 | 0 | 0 | 0.00 | 0 OK | 15 mnt lalu | [buka](faucet/faucet10.txt) |
+| faucet11 | 1,000 | 280 | 109 | 1400.00 | 24 OK | 15 mnt lalu | [buka](faucet/faucet11.txt) |
 
 sumber: [faucet-sd](https://github.com/enrikobastian/faucet-sd)
 

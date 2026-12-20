@@ -94,16 +94,19 @@ def tulis_akun(nama, baris, scan_n):
     (OUT / f'{nama}.txt').write_text('\n'.join(L) + '\n', encoding='utf-8')
 
 
-def tulis_wallet(nama, baris):
+def tulis_wallet(nama, baris, agent=''):
     """Satu file .env per akun. Tanpa private key, tanpa encoded, tanpa nama file keystore."""
     W = ROOT / 'wallet'
     W.mkdir(exist_ok=True)
-    kunci = f'faucet{int(nama[6:]):02d}'
+    nomor = int(nama[6:])
+    kunci = f'{nomor:02d}-{agent or nama}'  # urut angka, lalu nama agent wallet
     tot_saldo = sum(r['saldo'] for r in baris)
     L = [f'# {nama.upper()} - detail wallet FLOP testnet',
+         f'# agent wallet: {agent or "-"}',
          f'# dibuat g.py/laporan.py {time.strftime("%Y-%m-%d %H:%M")}',
          '# private key TIDAK ada di file ini (repo publik). unduh: 5login/login.py',
          f'AKUN={nama}',
+         f'AGENT_WALLET={agent}',
          f'JUMLAH_WALLET={len(baris)}',
          f'TERSCAN={sum(1 for r in baris if r["nonce"] != "-")}',
          f'TOTAL_SALDO_FLOP={tot_saldo:.4f}',
@@ -174,7 +177,7 @@ def main(argv):
                     'catatan': ('hanya alamat + statistik; private key TIDAK ada '
                                 'di repo ini (repo publik)')}}
     for k in akun:
-        idx[k] = tulis_wallet(k, semua[k])
+        idx[k] = tulis_wallet(k, semua[k], data[k][0].get('nama', '') if data[k] else '')
     (ROOT / 'wallet' / 'index.json').write_text(
         json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 

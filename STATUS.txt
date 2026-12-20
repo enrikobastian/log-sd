@@ -1,4 +1,4 @@
-STATUS LAPORAN | 2026-12-20 21:01:35
+STATUS LAPORAN | 2026-12-20 21:03:11
 11 akun | 11,000 wallet | terscan 2 | saldo 5016.4037 FLOP
 
 akun        wallet  terscan       saldo    ok  gagal  spend      flop
@@ -13,3 +13,4 @@ faucet8       1000        0      0.0000     0      0      0      0.00
 faucet9       1000        0      0.0000     0      0      0      0.00
 faucet10      1000        0      0.0000     0      0      0      0.00
 faucet11      1000        0     30.0000   105    104      0      0.00
+TOTAL       11,000        2   5016.4037   676  3,314     43    286.54

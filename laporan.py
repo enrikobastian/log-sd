@@ -141,9 +141,13 @@ def main(argv):
                  f'{sum(r["saldo"] for r in v):.4f} | {sum(r["ok_f"] for r in v):,} | '
                  f'{sum(r["gagal_f"] for r in v):,} | {sum(r["spend_b"] for r in v):,} | '
                  f'{sum(r["flop_b"] for r in v):.2f} | [buka](laporan/{k}.txt) |')
+    L.append(f'| **TOTAL** | **{tot_w:,}** | **{terscan:,}** | '
+             f'**{tot_saldo:.4f}** | **{tot_ok:,}** | **{tot_g:,}** | '
+             f'**{tot_spend:,}** | **{tot_flop:.2f}** | '
+             f'[semua](laporan/) |')
     L += ['', '## Cara baca', '',
-          '```', 'laporan/faucetN.txt  1000 wallet bernomor + saldo + kerja faucet/belanja',
-          'wallet.json          sumber data (nama, alamat, statistik)',
+          '```',
+          'laporan/faucetN.txt  1000 wallet bernomor + saldo + kerja faucet/belanja',
           'scan_cache.jsonl     hasil scan.py (saldo, nonce, channel)', '```', '',
           'Alamat dipendekkan. Private key, seed, dan proxy tidak pernah masuk repo.',
           '',
@@ -162,6 +166,9 @@ def main(argv):
                  f'{sum(r["saldo"] for r in v):>11.4f} {sum(r["ok_f"] for r in v):>5} '
                  f'{sum(r["gagal_f"] for r in v):>6} {sum(r["spend_b"] for r in v):>6} '
                  f'{sum(r["flop_b"] for r in v):>9.2f}')
+    S.append(f'{"TOTAL":10} {tot_w:>7,} {terscan:>8,} '
+             f'{tot_saldo:>11.4f} {tot_ok:>5,} {tot_g:>6,} {tot_spend:>6,} '
+             f'{tot_flop:>9.2f}')
     (ROOT / 'STATUS.txt').write_text('\n'.join(S) + '\n', encoding='utf-8')
     print(f'  tulis README.md + STATUS.txt + {len(akun)} berkas laporan/ '
           f'| {tot_w:,} wallet | terscan {terscan:,} | saldo {tot_saldo:.4f} FLOP')

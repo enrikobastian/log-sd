@@ -1,6 +1,6 @@
 # Pusat laporan FLOP testnet
 
-update: 2026-12-20 21:07:51
+update: 2026-12-20 21:10:00
 
 - akun        : 11
 - wallet      : 11,000 (unik, faucet & belanja memakai wallet sama)

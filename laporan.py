@@ -98,6 +98,7 @@ def tulis_wallet(nama, baris):
     """Detail 1 akun + index.json. TANPA private key, tanpa encoded, tanpa nama file keystore."""
     W = ROOT / 'wallet'
     W.mkdir(exist_ok=True)
+    kunci = f'faucet{int(nama[6:]):02d}'  # faucet01..faucet11 -> urut di Explorer
     L = [f'{nama.upper()} | DETAIL WALLET | {time.strftime("%Y-%m-%d %H:%M")}',
          f'wallet: {len(baris):,} | terscan: {sum(1 for r in baris if r["nonce"] != "-"):,}',
          'unduh keystore: jalankan 5login/login.py (lokal, tidak pernah di repo ini)',
@@ -109,7 +110,7 @@ def tulis_wallet(nama, baris):
                  f'{str(r["nonce"]):>5} {str(r["tx"]):>4} {r["channel"]:>3}  '
                  f'{r["dibuat"][:16]:16}  '
                  f'https://testnet.flopscan.io/account/{r["alamat"]}')
-    (W / f'{nama}.txt').write_text('\n'.join(L) + '\n', encoding='utf-8')
+    (W / f'{kunci}.txt').write_text('\n'.join(L) + '\n', encoding='utf-8')
     return [{'n': r['n'], 'nama': r['nama'], 'alamat': r['alamat'],
              'saldo': r['saldo'], 'nonce': r['nonce'], 'tx': r['tx'],
              'dibuat': r['dibuat'], 'channel': r['channel'],

@@ -94,6 +94,32 @@ def tulis_akun(nama, baris, scan_n):
     (OUT / f'{nama}.txt').write_text('\n'.join(L) + '\n', encoding='utf-8')
 
 
+def tulis_wallet(nama, baris):
+    """Detail 1 akun + index.json. TANPA private key, tanpa encoded, tanpa nama file keystore."""
+    W = ROOT / 'wallet'
+    W.mkdir(exist_ok=True)
+    L = [f'{nama.upper()} | DETAIL WALLET | {time.strftime("%Y-%m-%d %H:%M")}',
+         f'wallet: {len(baris):,} | terscan: {sum(1 for r in baris if r["nonce"] != "-"):,}',
+         'unduh keystore: jalankan 5login/login.py (lokal, tidak pernah di repo ini)',
+         '-' * 118,
+         f'{"no":>4} {"wallet":22} {"alamat":48} {"saldo":>10} {"nonce":>5} {"tx":>4} '
+         f'{"ch":>3}  {"dibuat":16}  scan']
+    for r in baris:
+        L.append(f'{r["n"]:>4} {r["nama"][:22]:22} {r["alamat"]:48} {r["saldo"]:>10.4f} '
+                 f'{str(r["nonce"]):>5} {str(r["tx"]):>4} {r["channel"]:>3}  '
+                 f'{r["dibuat"][:16]:16}  '
+                 f'https://testnet.flopscan.io/account/{r["alamat"]}')
+    (W / f'{nama}.txt').write_text('\n'.join(L) + '\n', encoding='utf-8')
+    return [{'n': r['n'], 'nama': r['nama'], 'alamat': r['alamat'],
+             'saldo': r['saldo'], 'nonce': r['nonce'], 'tx': r['tx'],
+             'dibuat': r['dibuat'], 'channel': r['channel'],
+             'settled': r['settled'], 'miner_paid': r['miner_paid'],
+             'ok_faucet': r['ok_f'], 'gagal_faucet': r['gagal_f'],
+             'spend_belanja': r['spend_b'], 'flop_belanja': r['flop_b'],
+             'terakhir': max(r['t_f'], r['t_b'])}
+            for r in baris]
+
+
 def main(argv):
     info, akun, data = baca_wallet()
     scan = baca_scan()
@@ -124,6 +150,15 @@ def main(argv):
 
     for k in akun:
         tulis_akun(k, semua[k], sum(1 for r in semua[k] if r['nonce'] != '-'))
+    idx = {'info': {'dibuat': time.strftime('%Y-%m-%d %H:%M:%S'),
+                    'sumber': 'wallet.json + scan_cache.jsonl',
+                    'akun': len(akun), 'total_wallet': tot_w,
+                    'catatan': ('hanya alamat + statistik; private key TIDAK ada '
+                                'di repo ini (repo publik)')}}
+    for k in akun:
+        idx[k] = tulis_wallet(k, semua[k])
+    (ROOT / 'wallet' / 'index.json').write_text(
+        json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
     L = ['# Pusat laporan FLOP testnet', '',
          f'update: {time.strftime("%Y-%m-%d %H:%M:%S")}', '',
@@ -147,7 +182,9 @@ def main(argv):
              f'[semua](laporan/) |')
     L += ['', '## Cara baca', '',
           '```',
-          'laporan/faucetN.txt  1000 wallet bernomor + saldo + kerja faucet/belanja',
+          'laporan/faucetN.txt  1000 wallet bernomor + saldo + kerja',
+          'wallet/faucetN.txt   1000 wallet + alamat penuh + link scan',
+          'wallet/index.json    mesin baca: alamat, saldo, statistik (tanpa key)',
           'scan_cache.jsonl     hasil scan.py (saldo, nonce, channel)', '```', '',
           'Alamat dipendekkan. Private key, seed, dan proxy tidak pernah masuk repo.',
           '',

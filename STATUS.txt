@@ -1,4 +1,4 @@
-STATUS LAPORAN | 2026-12-20 21:03:11
+STATUS LAPORAN | 2026-12-20 21:07:51
 11 akun | 11,000 wallet | terscan 2 | saldo 5016.4037 FLOP
 
 akun        wallet  terscan       saldo    ok  gagal  spend      flop

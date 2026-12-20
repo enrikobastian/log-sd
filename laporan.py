@@ -95,22 +95,39 @@ def tulis_akun(nama, baris, scan_n):
 
 
 def tulis_wallet(nama, baris):
-    """Detail 1 akun + index.json. TANPA private key, tanpa encoded, tanpa nama file keystore."""
+    """Satu file .env per akun. Tanpa private key, tanpa encoded, tanpa nama file keystore."""
     W = ROOT / 'wallet'
     W.mkdir(exist_ok=True)
-    kunci = f'faucet{int(nama[6:]):02d}'  # faucet01..faucet11 -> urut di Explorer
-    L = [f'{nama.upper()} | DETAIL WALLET | {time.strftime("%Y-%m-%d %H:%M")}',
-         f'wallet: {len(baris):,} | terscan: {sum(1 for r in baris if r["nonce"] != "-"):,}',
-         'unduh keystore: jalankan 5login/login.py (lokal, tidak pernah di repo ini)',
-         '-' * 118,
-         f'{"no":>4} {"wallet":22} {"alamat":48} {"saldo":>10} {"nonce":>5} {"tx":>4} '
-         f'{"ch":>3}  {"dibuat":16}  scan']
+    kunci = f'faucet{int(nama[6:]):02d}'
+    tot_saldo = sum(r['saldo'] for r in baris)
+    L = [f'# {nama.upper()} - detail wallet FLOP testnet',
+         f'# dibuat g.py/laporan.py {time.strftime("%Y-%m-%d %H:%M")}',
+         '# private key TIDAK ada di file ini (repo publik). unduh: 5login/login.py',
+         f'AKUN={nama}',
+         f'JUMLAH_WALLET={len(baris)}',
+         f'TERSCAN={sum(1 for r in baris if r["nonce"] != "-")}',
+         f'TOTAL_SALDO_FLOP={tot_saldo:.4f}',
+         f'TOTAL_KE_MINER_FLOP={sum(r["miner_paid"] for r in baris):.4f}',
+         '']
     for r in baris:
-        L.append(f'{r["n"]:>4} {r["nama"][:22]:22} {r["alamat"]:48} {r["saldo"]:>10.4f} '
-                 f'{str(r["nonce"]):>5} {str(r["tx"]):>4} {r["channel"]:>3}  '
-                 f'{r["dibuat"][:16]:16}  '
-                 f'https://testnet.flopscan.io/account/{r["alamat"]}')
-    (W / f'{kunci}.txt').write_text('\n'.join(L) + '\n', encoding='utf-8')
+        p = f'WALLET_{r["n"]:04d}'
+        L.append(f'{p}_NAMA="{r["nama"]}"')
+        L.append(f'{p}_ALAMAT={r["alamat"]}')
+        L.append(f'{p}_SALDO={r["saldo"]:.4f}')
+        L.append(f'{p}_NONCE={r["nonce"]}')
+        L.append(f'{p}_TX={r["tx"]}')
+        L.append(f'{p}_DIBUAT="{r["dibuat"]}"')
+        L.append(f'{p}_CHANNEL={r["channel"]}')
+        L.append(f'{p}_SETTLED={r["settled"]}')
+        L.append(f'{p}_MINER_PAID={r["miner_paid"]:.4f}')
+        L.append(f'{p}_OK_FAUCET={r["ok_f"]}')
+        L.append(f'{p}_GAGAL_FAUCET={r["gagal_f"]}')
+        L.append(f'{p}_SPEND_BELANJA={r["spend_b"]}')
+        L.append(f'{p}_FLOP_BELANJA={r["flop_b"]:.4f}')
+        L.append(f'{p}_TERAKHIR="{max(r["t_f"], r["t_b"])}"')
+        L.append(f'{p}_SCAN=https://testnet.flopscan.io/account/{r["alamat"]}')
+        L.append('')
+    (W / f'{kunci}.env').write_text('\n'.join(L) + '\n', encoding='utf-8')
     return [{'n': r['n'], 'nama': r['nama'], 'alamat': r['alamat'],
              'saldo': r['saldo'], 'nonce': r['nonce'], 'tx': r['tx'],
              'dibuat': r['dibuat'], 'channel': r['channel'],
@@ -184,7 +201,7 @@ def main(argv):
     L += ['', '## Cara baca', '',
           '```',
           'laporan/faucetN.txt  1000 wallet bernomor + saldo + kerja',
-          'wallet/faucetN.txt   1000 wallet + alamat penuh + link scan',
+          'wallet/faucetNN.env  detail 1000 wallet, format .env (tanpa key)',
           'wallet/index.json    mesin baca: alamat, saldo, statistik (tanpa key)',
           'scan_cache.jsonl     hasil scan.py (saldo, nonce, channel)', '```', '',
           'Alamat dipendekkan. Private key, seed, dan proxy tidak pernah masuk repo.',

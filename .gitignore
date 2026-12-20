@@ -4,3 +4,5 @@ scan_cache.jsonl
 __pycache__/
 *.pyc
 .env
+# detail wallet (tanpa key) tetap di-commit
+!wallet/*.env

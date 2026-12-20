@@ -1,6 +1,6 @@
 # Pusat laporan FLOP testnet
 
-update: 2026-12-20 21:10:00
+update: 2026-12-20 21:11:03
 
 - akun        : 11
 - wallet      : 11,000 (unik, faucet & belanja memakai wallet sama)
@@ -28,7 +28,7 @@ update: 2026-12-20 21:10:00
 
 ```
 laporan/faucetN.txt  1000 wallet bernomor + saldo + kerja
-wallet/faucetN.txt   1000 wallet + alamat penuh + link scan
+wallet/faucetNN.env  detail 1000 wallet, format .env (tanpa key)
 wallet/index.json    mesin baca: alamat, saldo, statistik (tanpa key)
 scan_cache.jsonl     hasil scan.py (saldo, nonce, channel)
 ```
